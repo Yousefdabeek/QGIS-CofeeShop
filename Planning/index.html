@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تخطيط المدارس في نابلس</title>
+<style>
+:root{font-family:"Segoe UI",Tahoma,Arial,sans-serif;color:#162e28;background:#f3f4ec}
+*{box-sizing:border-box}body{margin:0}main{max-width:1330px;margin:auto;padding:30px 24px 50px}
+header{margin-bottom:21px}h1{font-size:clamp(27px,4vw,48px);margin:0 0 3px;letter-spacing:-.035em}
+h2{font-size:1.14rem;margin:0 0 12px}p{margin:8px 0;line-height:1.65;color:#40544a}
+.layout{display:grid;grid-template-columns:minmax(310px,.85fr) minmax(420px,1.4fr);gap:18px;align-items:start}
+.panel{background:#fffefa;border:1px solid #d3dbcd;border-radius:14px;padding:17px;min-width:0}
+.map-panel{position:sticky;top:12px}.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:.84rem;margin:11px 0}
+.swatch{display:inline-block;width:11px;height:11px;margin-left:5px;border-radius:3px}
+canvas{display:block;width:100%;height:440px;background:#eaf0e3;border:1px solid #d2dccc;border-radius:9px;cursor:crosshair;touch-action:none}
+button,textarea{font:inherit}button{padding:7px 11px;border:1px solid #b9cbbd;border-radius:7px;background:#fffefa;color:#173b30;cursor:pointer}
+button:hover,button[aria-pressed=true]{background:#e5efe0}button:focus-visible,textarea:focus-visible,canvas:focus-visible{outline:3px solid #007b76;outline-offset:3px}
+button:disabled{cursor:wait;opacity:.6}.primary{background:#163d32;border-color:#163d32;color:#fff;font-weight:650}.primary:hover{background:#235b49}
+.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:9px}textarea{width:100%;padding:9px;border:1px solid #aebdb1;border-radius:8px;resize:vertical;line-height:1.55}
+.result{margin-top:15px}.notice{font-size:.89rem}.err{color:#962b22}.metrics{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.metric{padding:6px 9px;background:#edf2e8;border-radius:6px;font-size:.89rem}
+.table-scroll{max-height:270px;overflow:auto;border:1px solid #e0e5db;border-radius:7px;margin:9px 0}
+table{border-collapse:collapse;width:100%;text-align:right;font-size:.88rem}td,th{padding:6px 8px;border-bottom:1px solid #e3e8dd;white-space:nowrap}
+th{position:sticky;top:0;background:#f0f3ea}tr.highlight{background:#edf4df;font-weight:650}a{color:#17664f}.source{font-size:.83rem}
+details{margin-top:10px}summary{cursor:pointer;color:#1c5643}#selection{min-height:25px}
+@media(max-width:850px){.layout{display:flex;flex-direction:column}.panel{width:100%}.map-panel{position:static;order:-1}canvas{height:340px}}
+</style>
+<main>
+  <header><h1>تخطيط المدارس في نابلس</h1><p>تحليل الوصول إلى المدارس داخل حدود تجمع نابلس، مع إسقاطات السكان ومراجع التخطيط.</p></header>
+  <div class="layout">
+    <section class="panel" aria-labelledby="question-title">
+      <h2 id="question-title">اسأل عن منطقة الدراسة</h2>
+      <form id="ask">
+        <textarea id="question" rows="3" maxlength="600" aria-label="السؤال">أين تقع المناطق السكنية الأبعد من ٥٠٠ متر عن المدارس في نابلس؟</textarea>
+        <div class="actions">
+          <button class="primary" id="submit">اعرض النتائج</button>
+          <button type="button" data-prompt="أين تقع المناطق السكنية الأبعد من ٥٠٠ متر عن المدارس في نابلس؟">٥٠٠ متر</button>
+          <button type="button" data-prompt="اعرض المناطق السكنية الأبعد من ٨٠٠ متر عن المدارس ورتّب التجمعات حسب النمو السكاني">٨٠٠ متر والنمو</button>
+        </div>
+      </form>
+      <div id="status" role="status"></div>
+      <div id="result" class="result"></div>
+    </section>
+    <section class="panel map-panel" aria-labelledby="map-title">
+      <h2 id="map-title">خريطة منطقة الدراسة</h2>
+      <canvas id="map" aria-label="خريطة نابلس. اختر نقطة بالنقر أو ارسم مستطيلاً بالسحب."></canvas>
+      <div class="legend">
+        <span><i class="swatch" style="background:#47746a"></i>حدود الدراسة</span>
+        <span><i class="swatch" style="background:#c15a2e"></i>سكن خارج نطاق المدارس</span>
+        <span><i class="swatch" style="background:#285caa"></i>مدارس مرسومة</span>
+      </div>
+      <div class="actions">
+        <button id="point" aria-pressed="true">تحديد نقطة</button>
+        <button id="box" aria-pressed="false">رسم نطاق</button>
+        <button id="zoom">تكبير النتائج</button>
+        <button id="reset">الخريطة كاملة</button>
+        <button id="export" disabled>تنزيل GeoJSON</button>
+      </div>
+      <p id="selection" class="notice" role="status">انقر لاختيار نقطة أو ارسم مستطيلاً لتغيير نطاق البحث.</p>
+      <p class="source"><a href="https://www.openstreetmap.org/copyright">© مساهمو OpenStreetMap</a> · GeoMOLG · UNDP GeoSmart</p>
+    </section>
+  </div>
+</main>
+<script src="/map.js" defer></script>
+</html>

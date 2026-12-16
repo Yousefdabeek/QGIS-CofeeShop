@@ -1,5 +1,9 @@
 # Nablus Coffee-Shop Site Selection
 
+## Arabic school-planning pilot
+
+Follow the one-time source setup in **DEMO.md**, then open **Start Planning.cmd** to run the Nablus school-planning pilot. See **DEMO.md** for setup, the Arabic 500 m and 800 m prompts, sources, methods, and limitations. The coffee-shop materials below describe the original study.
+
 Spatial analysis for a student-oriented coffee shop in Nablus, Palestine. At the 250 m café separation threshold, 65 cells passed the distance rules and one also passed the commercial master-plan check. The candidate requires a parcel-level review and a site visit.
 
 ## Open the QGIS project

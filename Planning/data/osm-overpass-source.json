@@ -1,0 +1,6020 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-16T19:00:38Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 431896692,
+  "lat": 32.2288040,
+  "lon": 35.3027046,
+  "tags": {
+    "amenity": "school",
+    "name": "Othman Bin Afan School For Boys",
+    "name:ar": "مدرسة عثمان بن عفان للذكور"
+  }
+},
+{
+  "type": "node",
+  "id": 431898965,
+  "lat": 32.2925718,
+  "lon": 35.2115947,
+  "tags": {
+    "amenity": "school",
+    "name": "Bait Omreen School",
+    "name:ar": "مدرسة بيت امرين"
+  }
+},
+{
+  "type": "node",
+  "id": 431902798,
+  "lat": 32.2178270,
+  "lon": 35.2931657,
+  "tags": {
+    "amenity": "school",
+    "name": "Nablus Industrial Secondary School",
+    "name:ar": "مدرسة نابلس الثانويه الصناعية"
+  }
+},
+{
+  "type": "node",
+  "id": 431907071,
+  "lat": 32.1614488,
+  "lon": 35.2814153,
+  "tags": {
+    "amenity": "school",
+    "name": "Awarta Secondary School For Boys",
+    "name:ar": "مدرسة عورتا الثانوية للبنين"
+  }
+},
+{
+  "type": "node",
+  "id": 431908922,
+  "lat": 32.2228630,
+  "lon": 35.3131699,
+  "tags": {
+    "amenity": "school",
+    "name": "Azmut High School For Boys",
+    "name:ar": "مدرسه عزموط الثانويه للبنين"
+  }
+},
+{
+  "type": "node",
+  "id": 431911736,
+  "lat": 32.2665108,
+  "lon": 35.1975212,
+  "tags": {
+    "amenity": "school",
+    "name": "Al Naqura Elementary School For Girls",
+    "name:ar": "مدرسة الناقورة الاساسية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 431915904,
+  "lat": 32.2267947,
+  "lon": 35.3009797,
+  "tags": {
+    "amenity": "school",
+    "name": "Abu Baker Al Sedeq School",
+    "name:ar": "مدرسة ابو بكر الصديق"
+  }
+},
+{
+  "type": "node",
+  "id": 431918163,
+  "lat": 32.2183907,
+  "lon": 35.2687117,
+  "tags": {
+    "amenity": "school",
+    "name": "Omar Al Mokhtar Elemintary School For Girls",
+    "name:ar": "مدرسه عمر المختار الاساسية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 431919446,
+  "lat": 32.2149581,
+  "lon": 35.2704300,
+  "tags": {
+    "amenity": "school",
+    "name": "Al Salahiah School For Boys",
+    "name:ar": "مدرسه الصلاحية للبنين"
+  }
+},
+{
+  "type": "node",
+  "id": 431921694,
+  "lat": 32.2195585,
+  "lon": 35.2686944,
+  "tags": {
+    "amenity": "school",
+    "name": "Al Razi School For Boys",
+    "name:ar": "مدرسة الرازي للذكور"
+  }
+},
+{
+  "type": "node",
+  "id": 431923180,
+  "lat": 32.2741109,
+  "lon": 35.1993446,
+  "tags": {
+    "amenity": "school",
+    "name": "Sabastia School For Girls",
+    "name:ar": "مدرسة بنات سبسطية"
+  }
+},
+{
+  "type": "node",
+  "id": 431923385,
+  "lat": 32.2156446,
+  "lon": 35.2767107,
+  "tags": {
+    "amenity": "school",
+    "name": "Naji Sabha Elemintary School For Girls",
+    "name:ar": "مدرسة ناجي صبحة الاساسية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 431925487,
+  "lat": 32.2245789,
+  "lon": 35.2340673,
+  "tags": {
+    "amenity": "school",
+    "name": "Kamal Junblat Secondary Girls School",
+    "name:ar": "مدرسة كمال جنبلاط الثانوية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 431926117,
+  "lat": 32.2338303,
+  "lon": 35.2401142,
+  "tags": {
+    "amenity": "school",
+    "name": "Al Salhen School For Boys",
+    "name:ar": "مدرسة الصالحين للذكور"
+  }
+},
+{
+  "type": "node",
+  "id": 431930045,
+  "lat": 32.2546806,
+  "lon": 35.1913784,
+  "tags": {
+    "amenity": "school",
+    "name": "Dair Sharaf Elementary School For Girls",
+    "name:ar": "مدرسة دير شرف الاساسية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 431930154,
+  "lat": 32.2159425,
+  "lon": 35.2694632,
+  "tags": {
+    "amenity": "school",
+    "name": "Al 'a'shah Elementary School For Girls",
+    "name:ar": "مدرسة عائشة الاساسية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 431930806,
+  "lat": 32.2252522,
+  "lon": 35.2335583,
+  "tags": {
+    "amenity": "school",
+    "name": "Fadwa Tukan School For Girls",
+    "name:ar": "مدرسة فدوى طوقان للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 431934079,
+  "lat": 32.2134895,
+  "lon": 35.1883991,
+  "tags": {
+    "addr:city": "Sarra",
+    "amenity": "school",
+    "name": "Sarra Secondary School",
+    "name:ar": "مدرسة صرة"
+  }
+},
+{
+  "type": "node",
+  "id": 431936071,
+  "lat": 32.2161624,
+  "lon": 35.2712088,
+  "tags": {
+    "amenity": "school",
+    "name": "Hasan Arafat School For Boys",
+    "name:ar": "مدرسة حسن عرفات للبنين"
+  }
+},
+{
+  "type": "node",
+  "id": 431937833,
+  "lat": 32.2114345,
+  "lon": 35.2836921,
+  "tags": {
+    "amenity": "school",
+    "name": "Khadija School For Girls",
+    "name:ar": "مدرسة خديجة للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 431940876,
+  "lat": 32.2384112,
+  "lon": 35.2121420,
+  "tags": {
+    "amenity": "school",
+    "name": "Al Itihad Secondary Mix School",
+    "name:ar": "مدرسة الاتحاد الثانوية المختلطة"
+  }
+},
+{
+  "type": "node",
+  "id": 431941546,
+  "lat": 32.2173170,
+  "lon": 35.2696894,
+  "tags": {
+    "amenity": "school",
+    "name": "Al Nizameiah Elementary School For Girls",
+    "name:ar": "مدرسه النظاميه الاساسيه للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 431948969,
+  "lat": 32.1807443,
+  "lon": 35.2165512,
+  "tags": {
+    "amenity": "school",
+    "name": "Asirah Al Kabaliyah Elemintary School",
+    "name:ar": "مدرسة عصيرة القبلية الاساسية"
+  }
+},
+{
+  "type": "node",
+  "id": 431949559,
+  "lat": 32.2235369,
+  "lon": 35.2547298,
+  "tags": {
+    "amenity": "school",
+    "name": "Asma' Elemintary School For Girls",
+    "name:ar": "مدرسة اسماء الاساسية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 431950451,
+  "lat": 32.3007684,
+  "lon": 35.1857303,
+  "tags": {
+    "amenity": "school",
+    "name": "Burqa Secondary School For Girls",
+    "name:ar": "مدرسة برقة الثانوية للبنين",
+    "name:en": "burqa secondary school for boys"
+  }
+},
+{
+  "type": "node",
+  "id": 431955544,
+  "lat": 32.2242278,
+  "lon": 35.2503964,
+  "tags": {
+    "amenity": "school",
+    "name": "Ibn Kotaybah Elemintary School For Boys",
+    "name:ar": "مدرسة ابن قتيبة الاساية للبنين"
+  }
+},
+{
+  "type": "node",
+  "id": 431959023,
+  "lat": 32.2157480,
+  "lon": 35.3207582,
+  "tags": {
+    "amenity": "school",
+    "name": "Deer Alhatab Elementary Mix School",
+    "name:ar": "مدرسة دير الحطب الاساسية المختلطة"
+  }
+},
+{
+  "type": "node",
+  "id": 431965920,
+  "lat": 32.1889966,
+  "lon": 35.2838463,
+  "tags": {
+    "amenity": "school",
+    "name": "Dohit Al Adab School",
+    "name:ar": "مدرسة دوحة الاداب",
+    "name:en": "Dohit Al Adab School"
+  }
+},
+{
+  "type": "node",
+  "id": 431967000,
+  "lat": 32.2724400,
+  "lon": 35.2166416,
+  "tags": {
+    "amenity": "school",
+    "name": "Ijnisinia Mix School",
+    "name:ar": "مدرسة اجنسنيا المختلطة"
+  }
+},
+{
+  "type": "node",
+  "id": 431968526,
+  "lat": 32.2084917,
+  "lon": 35.2799561,
+  "tags": {
+    "amenity": "school",
+    "name": "Samer Naim Abd Al Hadi School For Boys",
+    "name:ar": "مدرسة سامر عبد الهادي للبنين"
+  }
+},
+{
+  "type": "node",
+  "id": 431971146,
+  "lat": 32.2251974,
+  "lon": 35.2466116,
+  "tags": {
+    "addr:city": "Nablus",
+    "addr:street": "King Talal Street",
+    "amenity": "school",
+    "name": "Talal School For Boys",
+    "name:ar": "مدرسة طلال للبنين"
+  }
+},
+{
+  "type": "node",
+  "id": 431972656,
+  "lat": 32.2140033,
+  "lon": 35.2854560,
+  "tags": {
+    "amenity": "school",
+    "name": "Bassam Al Shak'a Secondary School For Boys",
+    "name:ar": "مدرسة بسام الشعكه الثانوية للبنين"
+  }
+},
+{
+  "type": "node",
+  "id": 431973909,
+  "lat": 32.2175453,
+  "lon": 35.2572987,
+  "tags": {
+    "amenity": "school",
+    "name": "Al Ghazaliah Elemintary School For Girls",
+    "name:ar": "مدرسة الغزالية الاساسيةللبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 431975659,
+  "lat": 32.2019300,
+  "lon": 35.2116318,
+  "tags": {
+    "amenity": "school",
+    "name": "Till Secondary School For Girls",
+    "name:ar": "مدرسة تل الثانويه للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 431983037,
+  "lat": 32.1523139,
+  "lon": 35.2735977,
+  "tags": {
+    "amenity": "school",
+    "name": "Oudala Elemintary Mix School (B)",
+    "name:ar": "مدرسة اودلا الساسية المختلطة (B)"
+  }
+},
+{
+  "type": "node",
+  "id": 431988413,
+  "lat": 32.2156145,
+  "lon": 35.2693873,
+  "tags": {
+    "amenity": "school",
+    "name": "'A'shah Secondary School For Girls",
+    "name:ar": "مدرسة عائشة الثانوية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 431988755,
+  "lat": 32.2165473,
+  "lon": 35.2723020,
+  "tags": {
+    "amenity": "school",
+    "name": "Nablus Secondary School For Girls",
+    "name:ar": "مدرسه بنات نابلس الثانوية"
+  }
+},
+{
+  "type": "node",
+  "id": 431989277,
+  "lat": 32.2118099,
+  "lon": 35.2777494,
+  "tags": {
+    "amenity": "school",
+    "name": "Islamic School For Boys",
+    "name:ar": "المدرسة الاسلامية للبنين",
+    "opening_hours": "Su-Th 07:00-13:10",
+    "operator": "جمعيةالتضامن الخيرية",
+    "website": "http://212.14.238.196:81/LoginPage.aspx"
+  }
+},
+{
+  "type": "node",
+  "id": 431989308,
+  "lat": 32.2079579,
+  "lon": 35.2848366,
+  "tags": {
+    "amenity": "school",
+    "name": "Balata Secondary School For girls",
+    "name:ar": "مدرسة بنات بلاطة الاعدادية"
+  }
+},
+{
+  "type": "node",
+  "id": 431990731,
+  "lat": 32.2173849,
+  "lon": 35.2674966,
+  "tags": {
+    "amenity": "school",
+    "name": "Al Khansa' Secondary School For Girls",
+    "name:ar": "مدرسة الخنساء الثانوية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 431992554,
+  "lat": 32.2244965,
+  "lon": 35.2207891,
+  "tags": {
+    "amenity": "school",
+    "name": "Al Janah School",
+    "name:ar": "مدرسة الجنة"
+  }
+},
+{
+  "type": "node",
+  "id": 431994378,
+  "lat": 32.1485720,
+  "lon": 35.2465851,
+  "tags": {
+    "amenity": "school",
+    "name": "Ainabous Secondary School For Girls",
+    "name:ar": "مدرسة بنات عينابوس الثانوية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 431995565,
+  "lat": 32.2268255,
+  "lon": 35.2412560,
+  "tags": {
+    "amenity": "school",
+    "name": "Yasir Arafat Elemintary School For Boys",
+    "name:ar": "مدرسة ياسر عرفات الاساسية للبنين"
+  }
+},
+{
+  "type": "node",
+  "id": 431997212,
+  "lat": 32.2167000,
+  "lon": 35.2719852,
+  "tags": {
+    "amenity": "school",
+    "name": "Al Farouq Mix School",
+    "name:ar": "مدرسة الفاروق المختلطه"
+  }
+},
+{
+  "type": "node",
+  "id": 432000171,
+  "lat": 32.3024471,
+  "lon": 35.1943080,
+  "tags": {
+    "amenity": "school",
+    "name": "Burqa Secondary School For Girls",
+    "name:ar": "مدرسة برقة الثانوية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 432004110,
+  "lat": 32.2210268,
+  "lon": 35.2311774,
+  "tags": {
+    "amenity": "school",
+    "name": "Husien Al Sabagh Secondary School For Girls",
+    "name:ar": "مدرسة حسين الصباغ الثانوية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 432004287,
+  "lat": 32.1421511,
+  "lon": 35.2835083,
+  "tags": {
+    "amenity": "school",
+    "name": "Beita Mixed Elementary School",
+    "name:ar": "مدرسة بيتا الاساسية المختلطة"
+  }
+},
+{
+  "type": "node",
+  "id": 432005024,
+  "lat": 32.2139920,
+  "lon": 35.2860004,
+  "tags": {
+    "amenity": "school",
+    "name": "Qadri Tuqan Elementary School For Boys",
+    "name:ar": "مدرسة قدري طوقان الاساسية للبنين"
+  }
+},
+{
+  "type": "node",
+  "id": 432005457,
+  "lat": 32.2173394,
+  "lon": 35.2641516,
+  "tags": {
+    "amenity": "school",
+    "name": "Zafir Al Masri School For Girls",
+    "name:ar": "مدرسة ظافر المصري للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 432007406,
+  "lat": 32.2114753,
+  "lon": 35.3162489,
+  "tags": {
+    "amenity": "school",
+    "name": "Salem And Deer Al Hatab School For Boys",
+    "name:ar": "مدرسة سالم ودير الحطب الثانويه للبني"
+  }
+},
+{
+  "type": "node",
+  "id": 432009899,
+  "lat": 32.1493361,
+  "lon": 35.2458380,
+  "tags": {
+    "amenity": "school",
+    "name": "Ainabous Secondary School For Boys",
+    "name:ar": "مدرسة ذكور عينابوس الثانوية للبنين"
+  }
+},
+{
+  "type": "node",
+  "id": 432038264,
+  "lat": 32.2266647,
+  "lon": 35.2419335,
+  "tags": {
+    "amenity": "school",
+    "name": "Tala'i Al Amal Schools",
+    "name:ar": "مدارس طلائع الامل"
+  }
+},
+{
+  "type": "node",
+  "id": 432039126,
+  "lat": 32.3014846,
+  "lon": 35.1879367,
+  "tags": {
+    "amenity": "school",
+    "name": "Burqa Elemintary School",
+    "name:ar": "مدرسة برقة الاساسية"
+  }
+},
+{
+  "type": "node",
+  "id": 432041004,
+  "lat": 32.2173332,
+  "lon": 35.2572771,
+  "tags": {
+    "amenity": "school",
+    "name": "Abd Al Mogheth Al Ansari Secondary School For Girls",
+    "name:ar": "مدرسة عبد المغيث الانصاري الثانوية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 432041697,
+  "lat": 32.1939621,
+  "lon": 35.3694987,
+  "tags": {
+    "amenity": "school",
+    "name": "Bait Dajan Secondary School For Girls",
+    "name:ar": "مدرسة بيت دجن الثانوية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 432045253,
+  "lat": 32.1489899,
+  "lon": 35.2448310,
+  "tags": {
+    "amenity": "school",
+    "name": "Ainabous School",
+    "name:ar": "مدرسة عينابوس"
+  }
+},
+{
+  "type": "node",
+  "id": 432045485,
+  "lat": 32.2632279,
+  "lon": 35.1952590,
+  "tags": {
+    "amenity": "school",
+    "name": "Al Naqura Secondary Mix School",
+    "name:ar": "مدرسة الناقورة الثانوية المختلطة"
+  }
+},
+{
+  "type": "node",
+  "id": 432047386,
+  "lat": 32.1841784,
+  "lon": 35.2329571,
+  "tags": {
+    "amenity": "school",
+    "name": "Madama Boys Secondary School",
+    "name:ar": "مدرسة ذكور مادما الثانوية"
+  }
+},
+{
+  "type": "node",
+  "id": 432047834,
+  "lat": 32.2186416,
+  "lon": 35.2719671,
+  "tags": {
+    "addr:city": "نابلس",
+    "addr:street": "طلعة اسو",
+    "amenity": "school",
+    "name": "مدرسة عبد الرحيم جردانة",
+    "name:ar": "مدرسةعبد الرحيم جردانة الثانوية للذكور"
+  }
+},
+{
+  "type": "node",
+  "id": 432059557,
+  "lat": 32.2371695,
+  "lon": 35.1849139,
+  "tags": {
+    "amenity": "school",
+    "name": "Qoseen For Girls",
+    "name:ar": "مدرسة قوصين للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 432060717,
+  "lat": 32.2243783,
+  "lon": 35.2393802,
+  "tags": {
+    "amenity": "school",
+    "name": "Islamic Secondary School For Boys",
+    "name:ar": "المدرسة الاسلاميةالثانويةللبنين"
+  }
+},
+{
+  "type": "node",
+  "id": 432062561,
+  "lat": 32.2417808,
+  "lon": 35.1888125,
+  "tags": {
+    "amenity": "school",
+    "name": "Qusin Mixed Secondary School",
+    "name:ar": "مدرسة قوصين الثانوية المختلطة"
+  }
+},
+{
+  "type": "node",
+  "id": 432064696,
+  "lat": 32.2514319,
+  "lon": 35.2677238,
+  "tags": {
+    "amenity": "school",
+    "name": "Asirah Elementary School For Girls",
+    "name:ar": "مدرسة عصيرة الشمالية الاساسية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 432064821,
+  "lat": 32.2223918,
+  "lon": 35.2990362,
+  "tags": {
+    "amenity": "school",
+    "name": "Askar Elemintary School For Girls",
+    "name:ar": "مدرسة عسكر الاساسية للبنات",
+    "name:en": "Askar Basic Girls School"
+  }
+},
+{
+  "type": "node",
+  "id": 432068279,
+  "lat": 32.2062622,
+  "lon": 35.2819813,
+  "tags": {
+    "amenity": "school",
+    "name": "Al Imam Al Shaf'i",
+    "name:ar": "مدرسة الامام الشافعي"
+  }
+},
+{
+  "type": "node",
+  "id": 432069606,
+  "lat": 32.2246529,
+  "lon": 35.2601454,
+  "tags": {
+    "amenity": "school",
+    "name": "مدرسة الكندي الاساسية للبنين",
+    "name:en": "Al Kindi Elementary School For Boys"
+  }
+},
+{
+  "type": "node",
+  "id": 432069825,
+  "lat": 32.2237629,
+  "lon": 35.2613882,
+  "tags": {
+    "amenity": "school",
+    "name": "مدرسة المعري الاساسية للبنين",
+    "name:en": "Al Maari Elementary School For Boys"
+  }
+},
+{
+  "type": "node",
+  "id": 432070114,
+  "lat": 32.2154968,
+  "lon": 35.2726042,
+  "tags": {
+    "amenity": "school",
+    "name": "Al Ameriah School For Girls",
+    "name:ar": "مدرسه العامريه للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 432071858,
+  "lat": 32.2210419,
+  "lon": 35.2289005,
+  "tags": {
+    "amenity": "school",
+    "name": "Jamal Al Masri Secondary School For Girls",
+    "name:ar": "مدرسة جمال المصري الثانوية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 432072942,
+  "lat": 32.3070987,
+  "lon": 35.1641419,
+  "tags": {
+    "amenity": "school",
+    "name": "Bazaria Elemintary Mix School",
+    "name:ar": "مدرسة بزاريا الاساسية المختلطة"
+  }
+},
+{
+  "type": "node",
+  "id": 432073723,
+  "lat": 32.2253933,
+  "lon": 35.2462031,
+  "tags": {
+    "amenity": "school",
+    "name": "Abd Al Minim Al Saieh School For Girls",
+    "name:ar": "مدرسة عبد المنعم السايح للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 432074052,
+  "lat": 32.2211372,
+  "lon": 35.2535643,
+  "tags": {
+    "addr:city": "نابلس",
+    "amenity": "school",
+    "name": "Adel Zoaiter Elementary School For Girls",
+    "name:ar": "مدرسة عادل زعيتر الاساسية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 432076919,
+  "lat": 32.2316256,
+  "lon": 35.2538400,
+  "tags": {
+    "amenity": "school",
+    "name": "Said Sail Elemintary School For Boys",
+    "name:ar": "مدرسة الشهيد سعد صايل الاساسية للبنين"
+  }
+},
+{
+  "type": "node",
+  "id": 432081263,
+  "lat": 32.2839578,
+  "lon": 35.2161262,
+  "tags": {
+    "amenity": "school",
+    "name": "Nos Jbail school",
+    "name:ar": "مدرسة نص جبيل"
+  }
+},
+{
+  "type": "node",
+  "id": 432084385,
+  "lat": 32.2206663,
+  "lon": 35.2905374,
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "node",
+  "id": 432086842,
+  "lat": 32.2549833,
+  "lon": 35.1912845,
+  "tags": {
+    "amenity": "school",
+    "name": "Dair Sharaf Secondary Mix School",
+    "name:ar": "مدرسة دير شرف الثانويه المختلطه"
+  }
+},
+{
+  "type": "node",
+  "id": 432092274,
+  "lat": 32.1544392,
+  "lon": 35.2595589,
+  "tags": {
+    "amenity": "school",
+    "name": "Al Hanan School",
+    "name:ar": "مدرسة الحنان"
+  }
+},
+{
+  "type": "node",
+  "id": 432092953,
+  "lat": 32.1440281,
+  "lon": 35.2852069,
+  "tags": {
+    "amenity": "school",
+    "name": "Beita Girls Elementary School",
+    "name:ar": "مدرسة بيتا الاساسية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 432096774,
+  "lat": 32.1552312,
+  "lon": 35.2765185,
+  "tags": {
+    "amenity": "school",
+    "name": "Oudala Elemintary Mix School (A)",
+    "name:ar": "مدرسة اودلا الاساسية المختلطة (A)"
+  }
+},
+{
+  "type": "node",
+  "id": 432101040,
+  "lat": 32.2245135,
+  "lon": 35.2456291,
+  "tags": {
+    "amenity": "school",
+    "name": "Al Awkaf School",
+    "name:ar": "مدرسة الاوقاف"
+  }
+},
+{
+  "type": "node",
+  "id": 432101044,
+  "lat": 32.2085745,
+  "lon": 35.2850575,
+  "tags": {
+    "amenity": "school",
+    "name": "Balata Elemintary School For Girls",
+    "name:ar": "مدرسة بنات بلاطة الاساسية"
+  }
+},
+{
+  "type": "node",
+  "id": 432102229,
+  "lat": 32.2115417,
+  "lon": 35.3173564,
+  "tags": {
+    "amenity": "school",
+    "name": "Salem And Deer Al Hatab Basic",
+    "name:ar": "مدرسه سالم ودير الحطب الاساسية"
+  }
+},
+{
+  "type": "node",
+  "id": 432104702,
+  "lat": 32.2210597,
+  "lon": 35.3098796,
+  "tags": {
+    "amenity": "school",
+    "name": "Azmut School for Boys",
+    "name:ar": "مدرسة عزموط للبنين"
+  }
+},
+{
+  "type": "node",
+  "id": 432108022,
+  "lat": 32.1648400,
+  "lon": 35.2853074,
+  "tags": {
+    "amenity": "school",
+    "name": "Awarta Secondary Mix School",
+    "name:ar": "مدرسة عورتا الثانوية المختلطة"
+  }
+},
+{
+  "type": "node",
+  "id": 432109825,
+  "lat": 32.1765471,
+  "lon": 35.3390759,
+  "tags": {
+    "amenity": "school",
+    "name": "Bait Fourik School For Boys",
+    "name:ar": "مدرسة بيت فوريك للذكور"
+  }
+},
+{
+  "type": "node",
+  "id": 432109962,
+  "lat": 32.2135724,
+  "lon": 35.2854560,
+  "tags": {
+    "amenity": "school",
+    "name": "Al Haj Mazoz Al Masri Secondary School For Girls",
+    "name:ar": "مدرسة الحاج معزوز المصري الثانوية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 432110637,
+  "lat": 32.2244870,
+  "lon": 35.2333532,
+  "tags": {
+    "amenity": "school",
+    "name": "Rafidia Girls School",
+    "name:ar": "مدرسة بنات رفيديا"
+  }
+},
+{
+  "type": "node",
+  "id": 432116286,
+  "lat": 32.1946803,
+  "lon": 35.3629405,
+  "tags": {
+    "amenity": "school",
+    "name": "Bait Dajan Secondary School For Boys",
+    "name:ar": "مدرسة بيت دجن الثانوية للبنين"
+  }
+},
+{
+  "type": "node",
+  "id": 432118036,
+  "lat": 32.2168771,
+  "lon": 35.2665162,
+  "tags": {
+    "amenity": "school",
+    "name": "Ibn Hazm School For Boys",
+    "name:ar": "مدرسة ابن حزم للبنين"
+  }
+},
+{
+  "type": "node",
+  "id": 432123630,
+  "lat": 32.1775907,
+  "lon": 35.3390798,
+  "tags": {
+    "amenity": "school",
+    "name": "Bait Fourik Secondary School For Girls",
+    "name:ar": "مدرسة بيت فوريك الثانوية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 432126393,
+  "lat": 32.2313251,
+  "lon": 35.2519634,
+  "tags": {
+    "amenity": "school",
+    "name": "Al Hajeh Rashdah Secondary School For Girls",
+    "name:ar": "مدرسة الحاجة رشدة الثانوية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 432126425,
+  "lat": 32.2175389,
+  "lon": 35.2688706,
+  "tags": {
+    "amenity": "school",
+    "name": "Ibn Sina Elemintary School For Boys",
+    "name:ar": "مدرسة ابن سينا الاساسية للبنين"
+  }
+},
+{
+  "type": "node",
+  "id": 432128238,
+  "lat": 32.2138241,
+  "lon": 35.1884900,
+  "tags": {
+    "addr:city": "Sarra",
+    "amenity": "school",
+    "name": "Sarra Secondary School For Girls",
+    "name:ar": "مدرسة صرة الثاتوية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 432133096,
+  "lat": 32.2161847,
+  "lon": 35.2636089,
+  "tags": {
+    "amenity": "school",
+    "name": "Riad Al Salihen Schools",
+    "name:ar": "مدارس رياض الصالحين"
+  }
+},
+{
+  "type": "node",
+  "id": 432134240,
+  "lat": 32.1856714,
+  "lon": 35.3256877,
+  "tags": {
+    "amenity": "school",
+    "name": "Bait Fourik School For Boys",
+    "name:ar": "مدرسة بيت فوريك للبنين"
+  }
+},
+{
+  "type": "node",
+  "id": 432135866,
+  "lat": 32.2212692,
+  "lon": 35.2290055,
+  "tags": {
+    "amenity": "school",
+    "name": "Saed Bin Ameer Elementary School For Girls",
+    "name:ar": "مدرسة سعيد بن عامر الاساسية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 432137569,
+  "lat": 32.2101926,
+  "lon": 35.2808893,
+  "tags": {
+    "amenity": "school",
+    "name": "مدرسة الحاج فهمي الصيفي للاولاد",
+    "name:ar": "مدرسة الحاج فهمي الصغير للاولاد",
+    "name:en": "Al Haj Fahmi Al Saifi For Boys"
+  }
+},
+{
+  "type": "node",
+  "id": 432140781,
+  "lat": 32.2258164,
+  "lon": 35.2617514,
+  "tags": {
+    "amenity": "school",
+    "name": "مدرسة الشهيد عبد الرحيم محمودالثانوية للبنات",
+    "name:en": "Abd Al Rahem Mahmoud Secondary School For Girls"
+  }
+},
+{
+  "type": "node",
+  "id": 432146444,
+  "lat": 32.1493103,
+  "lon": 35.2560627,
+  "tags": {
+    "amenity": "school",
+    "name": "Huwara Boys Elementary School",
+    "name:ar": "مدرسة حوارة الاساسية للبنين"
+  }
+},
+{
+  "type": "node",
+  "id": 432152227,
+  "lat": 32.1886019,
+  "lon": 35.2819669,
+  "tags": {
+    "amenity": "school",
+    "name": "Al Quds Mix School",
+    "name:ar": "مدرسة القدس المختلطة",
+    "name:en": "Al Quds Mix School"
+  }
+},
+{
+  "type": "node",
+  "id": 432154232,
+  "lat": 32.2175293,
+  "lon": 35.2664888,
+  "tags": {
+    "amenity": "school",
+    "name": "Amr Bin Al 'as For Boys",
+    "name:ar": "مدرسة عمرو بن العاص للبنين"
+  }
+},
+{
+  "type": "node",
+  "id": 432154248,
+  "lat": 32.2522596,
+  "lon": 35.2691862,
+  "tags": {
+    "amenity": "school",
+    "name": "Asirah Al Shamaliah Elementary School For Boys",
+    "name:ar": "مدرسة عصيرة الشمالية الاساسية للبنين"
+  }
+},
+{
+  "type": "node",
+  "id": 432155778,
+  "lat": 32.2202899,
+  "lon": 35.2316379,
+  "tags": {
+    "amenity": "school",
+    "name": "Omar Bin Al Khatab Elementary School For Boys",
+    "name:ar": "مدرسة عمر بن الخطاب الاساسية للبنين"
+  }
+},
+{
+  "type": "node",
+  "id": 432156621,
+  "lat": 32.1650076,
+  "lon": 35.2878005,
+  "tags": {
+    "amenity": "school",
+    "name": "Awarta Elemintary School For Girls",
+    "name:ar": "مدرسة عورتا الاساسية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 432158886,
+  "lat": 32.2200371,
+  "lon": 35.2676343,
+  "tags": {
+    "amenity": "school",
+    "name": "Bisan Elemintary School For Girls",
+    "name:ar": "مدرسه بيسان الاساسية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 432159919,
+  "lat": 32.3072844,
+  "lon": 35.1632869,
+  "tags": {
+    "amenity": "school",
+    "name": "Bazaria Elemintaryi School For Girls",
+    "name:ar": "مدرسة بنات بزاريا الاساسية"
+  }
+},
+{
+  "type": "node",
+  "id": 432165958,
+  "lat": 32.2295920,
+  "lon": 35.3036544,
+  "tags": {
+    "amenity": "school",
+    "name": "Al Najah Elemintary Mix School",
+    "name:ar": "مدرسة النجاح الاساسيه المختلطة"
+  }
+},
+{
+  "type": "node",
+  "id": 432169689,
+  "lat": 32.1936160,
+  "lon": 35.2774386,
+  "tags": {
+    "amenity": "school",
+    "name": "Kofur Kalil Elemintary School For Boys",
+    "name:ar": "مدرسة كفر قليل الاساسية للبنين"
+  }
+},
+{
+  "type": "node",
+  "id": 432170188,
+  "lat": 32.1472090,
+  "lon": 35.2881543,
+  "tags": {
+    "amenity": "school",
+    "name": "Al Salam Elemintary School For Boys",
+    "name:ar": "مدرسة السلام الاساسية للذكور"
+  }
+},
+{
+  "type": "node",
+  "id": 432171247,
+  "lat": 32.1460655,
+  "lon": 35.2546149,
+  "tags": {
+    "amenity": "school",
+    "name": "Omar Bin Al Khatab School",
+    "name:ar": "مدرسة عمر بن الخطاب"
+  }
+},
+{
+  "type": "node",
+  "id": 432174047,
+  "lat": 32.2054346,
+  "lon": 35.2851769,
+  "tags": {
+    "amenity": "school",
+    "name": "Elemintary School For Girls",
+    "name:ar": "مدرسة اساسية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 432174936,
+  "lat": 32.2362690,
+  "lon": 35.2422283,
+  "tags": {
+    "amenity": "school",
+    "name": "Mohamed Tufaha Elemintary School For Girls",
+    "name:ar": "مدرسة محمد تفاحه الاساسية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 432175391,
+  "lat": 32.2357682,
+  "lon": 35.1875347,
+  "tags": {
+    "amenity": "school",
+    "name": "Qoseen School For Boys",
+    "name:ar": "مدرسة قوصين للبنين"
+  }
+},
+{
+  "type": "node",
+  "id": 432175756,
+  "lat": 32.3054956,
+  "lon": 35.1557966,
+  "tags": {
+    "amenity": "school",
+    "name": "Bazaria Secondary School For Boys- Under Construction",
+    "name:ar": "مدرسة بزاريا الثانوية للبنين-قيد الانشاء"
+  }
+},
+{
+  "type": "node",
+  "id": 432178342,
+  "lat": 32.2179099,
+  "lon": 35.3268233,
+  "tags": {
+    "amenity": "school",
+    "name": "Deer Ahatab For Girls",
+    "name:ar": "مدرسة دير الحطب للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 432178810,
+  "lat": 32.2234100,
+  "lon": 35.1965001,
+  "tags": {
+    "amenity": "school",
+    "name": "Bait Wazan Elemintary School",
+    "name:ar": "مدرسة بيت وزن الاساسية"
+  }
+},
+{
+  "type": "node",
+  "id": 432183105,
+  "lat": 32.2175352,
+  "lon": 35.2532067,
+  "tags": {
+    "amenity": "school",
+    "name": "مدرسة علي الطيبي الثانوية للبنين",
+    "name:ar": "مدرسة علي الطيبي الثانوية للبنين"
+  }
+},
+{
+  "type": "node",
+  "id": 432187169,
+  "lat": 32.2471149,
+  "lon": 35.2293378,
+  "tags": {
+    "addr:city": "نابلس",
+    "amenity": "school",
+    "name": "مدرسة زواتا",
+    "name:ar": "مدرسة زواتا",
+    "name:en": "Zawata School"
+  }
+},
+{
+  "type": "node",
+  "id": 432304356,
+  "lat": 32.1917581,
+  "lon": 35.1337853,
+  "tags": {
+    "amenity": "school",
+    "name": "Al Funduk Elemintary School",
+    "name:ar": "مدرسة الفندق الاساسية",
+    "name:en": "Al Funduk Elemintary School"
+  }
+},
+{
+  "type": "node",
+  "id": 432305083,
+  "lat": 32.1420565,
+  "lon": 35.1788568,
+  "tags": {
+    "amenity": "school",
+    "name": "School Under Construction",
+    "name:ar": "مدرسة قيد الانشاء"
+  }
+},
+{
+  "type": "node",
+  "id": 432305506,
+  "lat": 32.2021713,
+  "lon": 35.1308006,
+  "tags": {
+    "amenity": "school",
+    "name": "Hajjah Elemintary School For Boys",
+    "name:ar": "مدرسة حجة الاساسية للذكور"
+  }
+},
+{
+  "type": "node",
+  "id": 432314574,
+  "lat": 32.2013034,
+  "lon": 35.1307228,
+  "tags": {
+    "amenity": "school",
+    "name": "Hajjah Secondary School For Girls",
+    "name:ar": "مدرسة ذكور حجة الثانوية المختلطه"
+  }
+},
+{
+  "type": "node",
+  "id": 432317747,
+  "lat": 32.1808383,
+  "lon": 35.1315580,
+  "tags": {
+    "amenity": "school",
+    "name": "مدرسة جينصافوت الثانوية",
+    "name:ar": "مدرسة جينصافوت الثانوية",
+    "name:en": "Jinsafut High-School"
+  }
+},
+{
+  "type": "node",
+  "id": 432332587,
+  "lat": 32.2010042,
+  "lon": 35.1357580,
+  "tags": {
+    "amenity": "school",
+    "name": "Hajjah Secondary School For Girls",
+    "name:ar": "مدرسة حجة الثانوية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 432333087,
+  "lat": 32.2099546,
+  "lon": 35.1732944,
+  "tags": {
+    "amenity": "school",
+    "name": "Jit Secondary School For Girls",
+    "name:ar": "مدرسة جت الثانوية للبنات",
+    "name:en": "Jit Secondary School For Girls"
+  }
+},
+{
+  "type": "node",
+  "id": 432387013,
+  "lat": 32.2854966,
+  "lon": 35.1506172,
+  "tags": {
+    "amenity": "school",
+    "name": "Ramin Elementary School For Girls",
+    "name:ar": "مدرسة بنات رامين الاساسية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 432406889,
+  "lat": 32.2582988,
+  "lon": 35.1353067,
+  "tags": {
+    "amenity": "school",
+    "name": "Shohada' Bait Lid Secondary School For Boys",
+    "name:ar": "مدرسة شهداء بيت ليد الثانوية"
+  }
+},
+{
+  "type": "node",
+  "id": 432422405,
+  "lat": 32.2593450,
+  "lon": 35.1343868,
+  "tags": {
+    "amenity": "school",
+    "name": "Salah Al Shaib Elementary School",
+    "name:ar": "مدرسة صلاح الشايب الاساسية"
+  }
+},
+{
+  "type": "node",
+  "id": 432536724,
+  "lat": 32.2858717,
+  "lon": 35.1509249,
+  "tags": {
+    "amenity": "school",
+    "name:ar": "مدرسة"
+  }
+},
+{
+  "type": "node",
+  "id": 432540997,
+  "lat": 32.2593944,
+  "lon": 35.1338220,
+  "tags": {
+    "amenity": "school",
+    "name": "Bait Lid School For School",
+    "name:ar": "مدرسة بيت ليد للذكور"
+  }
+},
+{
+  "type": "node",
+  "id": 921189234,
+  "lat": 32.1945432,
+  "lon": 35.2652780,
+  "tags": {
+    "amenity": "school",
+    "name": "ישיבת הסדר הר ברכה",
+    "name:en": "Har Bracha Hesder Yeshiva",
+    "name:he": "ישיבת הסדר הר ברכה"
+  }
+},
+{
+  "type": "node",
+  "id": 960265690,
+  "lat": 32.2211439,
+  "lon": 35.2570733,
+  "tags": {
+    "addr:city": "نابلس",
+    "amenity": "school",
+    "name": "مدرسه الفاطمية",
+    "name:en": "Fatimid School"
+  }
+},
+{
+  "type": "node",
+  "id": 3890474088,
+  "lat": 32.2384706,
+  "lon": 35.3341767,
+  "tags": {
+    "amenity": "school",
+    "name": "בית ספר נחלת צבי",
+    "name:en": "Nahalat Tzvi School",
+    "name:he": "בית ספר נחלת צבי"
+  }
+},
+{
+  "type": "node",
+  "id": 4123777090,
+  "lat": 32.3014995,
+  "lon": 35.1883580,
+  "tags": {
+    "addr:street": "الشارع الرئيسي برقة",
+    "amenity": "school",
+    "name": "مدرسة برقة الاساسية للبنين",
+    "name:en": "Burka Elementary School for Boys"
+  }
+},
+{
+  "type": "node",
+  "id": 4319958097,
+  "lat": 32.2247725,
+  "lon": 35.2419087,
+  "tags": {
+    "amenity": "school",
+    "name": "روضة طلائع الأمل"
+  }
+},
+{
+  "type": "node",
+  "id": 4402533789,
+  "lat": 32.2401532,
+  "lon": 35.2353984,
+  "tags": {
+    "addr:street": "Extension Of Al-Sekah Street",
+    "amenity": "school",
+    "name": "جامعة القدس المفتوحة",
+    "name:ar": "جامعة القدس المفتوحة",
+    "name:en": "Al-Quds Open University"
+  }
+},
+{
+  "type": "node",
+  "id": 4414867992,
+  "lat": 32.2209533,
+  "lon": 35.2982191,
+  "tags": {
+    "amenity": "school",
+    "name": "مدرسة الأمهات",
+    "name:ar": "مدرسة الأمهات",
+    "name:en": "Mothers' school"
+  }
+},
+{
+  "type": "node",
+  "id": 4426661591,
+  "lat": 32.2193601,
+  "lon": 35.2976698,
+  "tags": {
+    "amenity": "school",
+    "name": "ذكور عسكر ألاساسيه"
+  }
+},
+{
+  "type": "node",
+  "id": 4442539191,
+  "lat": 32.2193336,
+  "lon": 35.2358236,
+  "tags": {
+    "addr:street": "Al-Makhfeyah Street",
+    "amenity": "school",
+    "name": "مدرسة المخفية",
+    "name:en": "Al makhfyia school for boys"
+  }
+},
+{
+  "type": "node",
+  "id": 4442777592,
+  "lat": 32.2258362,
+  "lon": 35.2341582,
+  "tags": {
+    "addr:street": "Akram Z'eiter Street",
+    "amenity": "school",
+    "name:en": "American Academy"
+  }
+},
+{
+  "type": "node",
+  "id": 4524380092,
+  "lat": 32.2318304,
+  "lon": 35.2090169,
+  "tags": {
+    "addr:street": "شارع بيت ايبا - بيت وزن",
+    "amenity": "school",
+    "name": "مدرسة مسقط الثانوية المختلطة",
+    "name:en": "masqat school"
+  }
+},
+{
+  "type": "node",
+  "id": 4650619014,
+  "lat": 32.2342490,
+  "lon": 35.2447025,
+  "tags": {
+    "amenity": "school",
+    "name": "مدرسة البسطامي",
+    "name:ar": "المدرسة الانجليزية الحديثة",
+    "name:en": "al bustami primary school"
+  }
+},
+{
+  "type": "node",
+  "id": 4664352995,
+  "lat": 32.2168431,
+  "lon": 35.2738010,
+  "tags": {
+    "amenity": "school",
+    "name": "كلية الروضة",
+    "name:en": "alrawdah college"
+  }
+},
+{
+  "type": "node",
+  "id": 4689474820,
+  "lat": 32.2030180,
+  "lon": 35.2880944,
+  "tags": {
+    "addr:housenumber": "0",
+    "addr:postcode": "00972",
+    "addr:street": "Al-Quds Street",
+    "amenity": "school",
+    "email": "jad.dwikat@hotmail.com",
+    "name": "روضة براعم الاقصى التعليمية",
+    "name:ar": "روضة براعم الاقصى التعليمية",
+    "name:en": "Bra3em alaqsa",
+    "opening_hours": "Su-Th 07:00-13:00",
+    "operator": "Eng. jad dwikat",
+    "phone": "092321994"
+  }
+},
+{
+  "type": "node",
+  "id": 4708726789,
+  "lat": 32.2219185,
+  "lon": 35.2616951,
+  "tags": {
+    "amenity": "school",
+    "email": "info@galaxy.ps",
+    "name": "جلاكسي للتدريب",
+    "name:ar": "جلاكسي للتدريب",
+    "name:en": "Galaxy Training Center",
+    "opening_hours": "Sa-Th 09:00-17:00",
+    "phone": "092373330",
+    "website": "http://www.galaxy.ps"
+  }
+},
+{
+  "type": "node",
+  "id": 4754419721,
+  "lat": 32.1838818,
+  "lon": 35.3310251,
+  "tags": {
+    "amenity": "school",
+    "name": "مدرسه بيت فوريك",
+    "name:ar": "مدرسه بيت فوريك",
+    "name:en": "Beit Furik School"
+  }
+},
+{
+  "type": "node",
+  "id": 4772921494,
+  "lat": 32.2235476,
+  "lon": 35.1635073,
+  "tags": {
+    "amenity": "school",
+    "name": "בי\"ס להבה",
+    "name:en": "Lehava School",
+    "name:he": "בי\"ס להבה",
+    "wikidata": "Q30526616"
+  }
+},
+{
+  "type": "node",
+  "id": 4803597821,
+  "lat": 32.2369983,
+  "lon": 35.2113135,
+  "tags": {
+    "amenity": "school",
+    "name": "مدرسه بنات بيت ايبا",
+    "name:en": "بيت ايبا"
+  }
+},
+{
+  "type": "node",
+  "id": 4864583521,
+  "lat": 32.2154286,
+  "lon": 35.2760400,
+  "tags": {
+    "addr:street": "Amman Street",
+    "amenity": "school",
+    "name:en": "Amideast",
+    "opening_hours": "Sa-Th 10:00-17:00"
+  }
+},
+{
+  "type": "node",
+  "id": 4988090621,
+  "lat": 32.2582475,
+  "lon": 35.3229672,
+  "tags": {
+    "amenity": "school",
+    "name": "مدرسة وادي الباذان الاساسية",
+    "name:ar": "مدرسة وادي الباذان الاساسية"
+  }
+},
+{
+  "type": "node",
+  "id": 5009451897,
+  "lat": 32.1718530,
+  "lon": 35.2359398,
+  "tags": {
+    "addr:city": "יצהר",
+    "amenity": "school",
+    "name": "ישיבת דורשי יחודך",
+    "name:he": "ישיבת דורשי יחודך"
+  }
+},
+{
+  "type": "node",
+  "id": 5078872524,
+  "lat": 32.2198600,
+  "lon": 35.2499432,
+  "tags": {
+    "addr:street": "شارع 27",
+    "amenity": "school",
+    "name": "مدرسة مهند المصري"
+  }
+},
+{
+  "type": "node",
+  "id": 5110697920,
+  "lat": 32.2928305,
+  "lon": 35.3460595,
+  "tags": {
+    "amenity": "school",
+    "name": "UNRWA School for Al-Far'a Camp Boys",
+    "name:ar": "مدرسة وكالة الغوث لذكور مخيم الفارعة",
+    "operator": "UNRWA"
+  }
+},
+{
+  "type": "node",
+  "id": 5110698121,
+  "lat": 32.2933656,
+  "lon": 35.3463814,
+  "tags": {
+    "amenity": "school",
+    "name": "UNRWA School for Al-Far'a Camp Girls",
+    "name:ar": "مدرسة وكالة الغوث لبنات مخيم الفارعة"
+  }
+},
+{
+  "type": "node",
+  "id": 5206660821,
+  "lat": 32.2198234,
+  "lon": 35.2326774,
+  "tags": {
+    "amenity": "school",
+    "name": "روضة وحضانة الشموع",
+    "name:en": "Rawdet w hadanet al shomouaa"
+  }
+},
+{
+  "type": "node",
+  "id": 5293491135,
+  "lat": 32.2330398,
+  "lon": 35.3418505,
+  "tags": {
+    "amenity": "school",
+    "name": "ישיבת ההסדר ברכת יוסף",
+    "name:en": "Hesder Yeshiva Birkat Yosef",
+    "name:he": "ישיבת ההסדר ברכת יוסף"
+  }
+},
+{
+  "type": "node",
+  "id": 5351793036,
+  "lat": 32.2633246,
+  "lon": 35.1848390,
+  "tags": {
+    "amenity": "school",
+    "name": "בית ספר שבי שומרון",
+    "name:en": "Shave Shomron School",
+    "name:he": "בית ספר שבי שומרון"
+  }
+},
+{
+  "type": "node",
+  "id": 5481103326,
+  "lat": 32.1717264,
+  "lon": 35.2361238,
+  "tags": {
+    "addr:city": "יצהר",
+    "amenity": "school",
+    "name": "ישיבת עוד יוסף חי",
+    "name:he": "ישיבת עוד יוסף חי",
+    "wikidata": "Q7033007"
+  }
+},
+{
+  "type": "node",
+  "id": 5605308621,
+  "lat": 32.2198150,
+  "lon": 35.2562166,
+  "tags": {
+    "addr:city": "نابلس",
+    "addr:street": "Old Najah Street",
+    "amenity": "school",
+    "name": "مدرسة جمال عبد الناصر",
+    "name:ar": "مدرسة جمال عبد الناصر",
+    "name:en": "Jamal abdl Naser school"
+  }
+},
+{
+  "type": "node",
+  "id": 5605308622,
+  "lat": 32.2393862,
+  "lon": 35.2452143,
+  "tags": {
+    "amenity": "school",
+    "name": "مدرسة جيل المستقبل"
+  }
+},
+{
+  "type": "node",
+  "id": 5625423221,
+  "lat": 32.1538339,
+  "lon": 35.2593048,
+  "tags": {
+    "amenity": "school",
+    "name": "مدرسة النور للسياقه"
+  }
+},
+{
+  "type": "node",
+  "id": 5647478924,
+  "lat": 32.2106653,
+  "lon": 35.2515804,
+  "tags": {
+    "amenity": "school",
+    "name": "مدرسة القادة الصغار"
+  }
+},
+{
+  "type": "node",
+  "id": 5863024785,
+  "lat": 32.2320875,
+  "lon": 35.2412847,
+  "tags": {
+    "amenity": "school",
+    "name": "مدرسة عبد الهاديالاساسية للبنين"
+  }
+},
+{
+  "type": "node",
+  "id": 6832092788,
+  "lat": 32.2336426,
+  "lon": 35.2458031,
+  "tags": {
+    "addr:street": "Al-Sheikh Mohammad Tuffaha Street",
+    "amenity": "school",
+    "name": "مدرسة الامير صارم الدين للبنين"
+  }
+},
+{
+  "type": "node",
+  "id": 6832093186,
+  "lat": 32.2352431,
+  "lon": 35.2426698,
+  "tags": {
+    "addr:city": "Nablus",
+    "addr:street": "Extension Of Al-Sekah Street",
+    "amenity": "school",
+    "name": "المدرسة الانجليزية الحديثة",
+    "name:en": "The Modern English School",
+    "opening_hours": "Su-Th 07:00-16:00"
+  }
+},
+{
+  "type": "node",
+  "id": 7216077294,
+  "lat": 32.2266687,
+  "lon": 35.2604943,
+  "tags": {
+    "amenity": "school",
+    "name": "محمود ابو غزالة",
+    "name:en": "Mahmood Abu-ghazala"
+  }
+},
+{
+  "type": "node",
+  "id": 8849226346,
+  "lat": 32.1971277,
+  "lon": 35.2056670,
+  "tags": {
+    "amenity": "school",
+    "name": "Tel girls secondory school",
+    "name:ar": "مدرسة تل الثانوية للبنات"
+  }
+},
+{
+  "type": "node",
+  "id": 8955456917,
+  "lat": 32.2174366,
+  "lon": 35.2926856,
+  "tags": {
+    "addr:street": "شارع كلية هشام حجاوي",
+    "amenity": "school",
+    "name": "المدرسة الصناعية",
+    "name:en": "Industrial School"
+  }
+},
+{
+  "type": "node",
+  "id": 9768216122,
+  "lat": 32.2720205,
+  "lon": 35.2975317,
+  "tags": {
+    "amenity": "school",
+    "name": "مدرسة طلوزة الثانوية المختلطة",
+    "name:en": "Talluza sec comprehensive school"
+  }
+},
+{
+  "type": "node",
+  "id": 11113805615,
+  "lat": 32.2238373,
+  "lon": 35.2992056,
+  "tags": {
+    "amenity": "school",
+    "name": "مدرسة الخراز لتعليم السياقه",
+    "phone": "0599335260"
+  }
+},
+{
+  "type": "node",
+  "id": 13649362503,
+  "lat": 32.2246603,
+  "lon": 35.2598788,
+  "tags": {
+    "amenity": "school",
+    "contact:facebook": "share/p/1GiVv5vZKH",
+    "name": "مدرسة الكندي الثانوية للبنين"
+  }
+},
+{
+  "type": "way",
+  "id": 385709187,
+  "bounds": {
+    "minlat": 32.2379488,
+    "minlon": 35.3334794,
+    "maxlat": 32.2390945,
+    "maxlon": 35.3349788
+  },
+  "nodes": [
+    3890474057,
+    3890474104,
+    3890474096,
+    3890474070,
+    3890474109,
+    3890474098,
+    3890474089,
+    3890474093,
+    3890474087,
+    3890474072,
+    3890474059,
+    3890474090,
+    3890474083,
+    3890474058,
+    3890474079,
+    3890474110,
+    3890474091,
+    3890474057
+  ],
+  "geometry": [
+    { "lat": 32.2390945, "lon": 35.3339247 },
+    { "lat": 32.2383844, "lon": 35.3334794 },
+    { "lat": 32.2382233, "lon": 35.3336994 },
+    { "lat": 32.2379488, "lon": 35.3338147 },
+    { "lat": 32.2380418, "lon": 35.3342841 },
+    { "lat": 32.2380713, "lon": 35.3344933 },
+    { "lat": 32.2380463, "lon": 35.3347186 },
+    { "lat": 32.2380146, "lon": 35.3348983 },
+    { "lat": 32.2380259, "lon": 35.3349520 },
+    { "lat": 32.2380849, "lon": 35.3349788 },
+    { "lat": 32.2381348, "lon": 35.3349520 },
+    { "lat": 32.2384615, "lon": 35.3347374 },
+    { "lat": 32.2385273, "lon": 35.3347213 },
+    { "lat": 32.2385976, "lon": 35.3347401 },
+    { "lat": 32.2386838, "lon": 35.3348259 },
+    { "lat": 32.2388585, "lon": 35.3344504 },
+    { "lat": 32.2389992, "lon": 35.3341661 },
+    { "lat": 32.2390945, "lon": 35.3339247 }
+  ],
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 484544166,
+  "bounds": {
+    "minlat": 32.2228712,
+    "minlon": 35.1627512,
+    "maxlat": 32.2242027,
+    "maxlon": 35.1641084
+  },
+  "nodes": [
+    4772922461,
+    4772922471,
+    4772922452,
+    4772921505,
+    4772922454,
+    4772922477,
+    4772921450,
+    4772921520,
+    4772921448,
+    4772921518,
+    4772921447,
+    4772921473,
+    4772921483,
+    4772921470,
+    4772922460,
+    4772921478,
+    4772921486,
+    4772921449,
+    4772921474,
+    4772921457,
+    4772922428,
+    4772922437,
+    4772921514,
+    4772922444,
+    4772922461
+  ],
+  "geometry": [
+    { "lat": 32.2242027, "lon": 35.1637490 },
+    { "lat": 32.2241820, "lon": 35.1630377 },
+    { "lat": 32.2241691, "lon": 35.1629658 },
+    { "lat": 32.2241237, "lon": 35.1629283 },
+    { "lat": 32.2239694, "lon": 35.1629175 },
+    { "lat": 32.2237743, "lon": 35.1628156 },
+    { "lat": 32.2237244, "lon": 35.1627512 },
+    { "lat": 32.2235065, "lon": 35.1627834 },
+    { "lat": 32.2232388, "lon": 35.1628317 },
+    { "lat": 32.2230210, "lon": 35.1628639 },
+    { "lat": 32.2229302, "lon": 35.1628907 },
+    { "lat": 32.2228757, "lon": 35.1629604 },
+    { "lat": 32.2228712, "lon": 35.1630355 },
+    { "lat": 32.2229030, "lon": 35.1637490 },
+    { "lat": 32.2229302, "lon": 35.1638778 },
+    { "lat": 32.2229892, "lon": 35.1639958 },
+    { "lat": 32.2230663, "lon": 35.1640601 },
+    { "lat": 32.2231571, "lon": 35.1640977 },
+    { "lat": 32.2232706, "lon": 35.1641084 },
+    { "lat": 32.2239286, "lon": 35.1640655 },
+    { "lat": 32.2240284, "lon": 35.1640548 },
+    { "lat": 32.2240965, "lon": 35.1640226 },
+    { "lat": 32.2241464, "lon": 35.1639582 },
+    { "lat": 32.2241782, "lon": 35.1638617 },
+    { "lat": 32.2242027, "lon": 35.1637490 }
+  ],
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 484948993,
+  "bounds": {
+    "minlat": 32.1605047,
+    "minlon": 35.1343942,
+    "maxlat": 32.1612670,
+    "maxlon": 35.1352793
+  },
+  "nodes": [
+    4776954377,
+    4776954383,
+    4776954396,
+    4776954276,
+    4776954281,
+    4776954350,
+    4776954266,
+    4776954257,
+    4776954354,
+    4776954255,
+    4776954399,
+    4776954229,
+    4776954377
+  ],
+  "geometry": [
+    { "lat": 32.1611453, "lon": 35.1344223 },
+    { "lat": 32.1605540, "lon": 35.1343942 },
+    { "lat": 32.1605222, "lon": 35.1348662 },
+    { "lat": 32.1605047, "lon": 35.1349529 },
+    { "lat": 32.1608628, "lon": 35.1349896 },
+    { "lat": 32.1608855, "lon": 35.1350754 },
+    { "lat": 32.1609128, "lon": 35.1351344 },
+    { "lat": 32.1609672, "lon": 35.1352310 },
+    { "lat": 32.1611080, "lon": 35.1352793 },
+    { "lat": 32.1611671, "lon": 35.1351076 },
+    { "lat": 32.1612261, "lon": 35.1350379 },
+    { "lat": 32.1612670, "lon": 35.1350003 },
+    { "lat": 32.1611453, "lon": 35.1344223 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "female": "yes",
+    "name": "בית יעקב",
+    "name:he": "בית יעקב"
+  }
+},
+{
+  "type": "way",
+  "id": 485210556,
+  "bounds": {
+    "minlat": 32.1611259,
+    "minlon": 35.1339719,
+    "maxlat": 32.1622614,
+    "maxlon": 35.1350824
+  },
+  "nodes": [
+    4779861025,
+    4779861026,
+    4779861031,
+    4779861027,
+    4779861023,
+    4779860120,
+    4779861030,
+    4779861032,
+    4779861024,
+    4779861028,
+    4779861033,
+    4779861025
+  ],
+  "geometry": [
+    { "lat": 32.1620754, "lon": 35.1343246 },
+    { "lat": 32.1615437, "lon": 35.1343582 },
+    { "lat": 32.1615255, "lon": 35.1340309 },
+    { "lat": 32.1613620, "lon": 35.1339719 },
+    { "lat": 32.1611259, "lon": 35.1339988 },
+    { "lat": 32.1613121, "lon": 35.1349483 },
+    { "lat": 32.1613575, "lon": 35.1350448 },
+    { "lat": 32.1613938, "lon": 35.1350824 },
+    { "lat": 32.1619024, "lon": 35.1350609 },
+    { "lat": 32.1618479, "lon": 35.1345888 },
+    { "lat": 32.1622614, "lon": 35.1345722 },
+    { "lat": 32.1620754, "lon": 35.1343246 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "name": "יסודי התורה",
+    "name:he": "יסודי התורה"
+  }
+},
+{
+  "type": "way",
+  "id": 485212217,
+  "bounds": {
+    "minlat": 32.1600269,
+    "minlon": 35.1375983,
+    "maxlat": 32.1606581,
+    "maxlon": 35.1385800
+  },
+  "nodes": [
+    4779880921,
+    4779881032,
+    4779881028,
+    4779881011,
+    4779880998,
+    4771008768,
+    4771008469,
+    4779880921
+  ],
+  "geometry": [
+    { "lat": 32.1600269, "lon": 35.1376090 },
+    { "lat": 32.1602449, "lon": 35.1375983 },
+    { "lat": 32.1606354, "lon": 35.1380060 },
+    { "lat": 32.1606581, "lon": 35.1385317 },
+    { "lat": 32.1601086, "lon": 35.1385800 },
+    { "lat": 32.1601064, "lon": 35.1385534 },
+    { "lat": 32.1600725, "lon": 35.1381514 },
+    { "lat": 32.1600269, "lon": 35.1376090 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "name": "אוהלי יעקב",
+    "name:he": "אוהלי יעקב"
+  }
+},
+{
+  "type": "way",
+  "id": 485212218,
+  "bounds": {
+    "minlat": 32.1594683,
+    "minlon": 35.1384941,
+    "maxlat": 32.1600087,
+    "maxlon": 35.1394329
+  },
+  "nodes": [
+    4779880989,
+    4779881080,
+    4779880987,
+    4779880995,
+    4779880950,
+    4779879520,
+    4779880970,
+    4779880989
+  ],
+  "geometry": [
+    { "lat": 32.1598997, "lon": 35.1384941 },
+    { "lat": 32.1594683, "lon": 35.1385156 },
+    { "lat": 32.1595046, "lon": 35.1392398 },
+    { "lat": 32.1598134, "lon": 35.1394329 },
+    { "lat": 32.1599270, "lon": 35.1391754 },
+    { "lat": 32.1599905, "lon": 35.1388804 },
+    { "lat": 32.1600087, "lon": 35.1385585 },
+    { "lat": 32.1598997, "lon": 35.1384941 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "female": "yes",
+    "name": "סמינר בית יעקב לבנות",
+    "name:he": "סמינר בית יעקב לבנות"
+  }
+},
+{
+  "type": "way",
+  "id": 491891146,
+  "bounds": {
+    "minlat": 32.1677079,
+    "minlon": 35.2329521,
+    "maxlat": 32.1684755,
+    "maxlon": 35.2340875
+  },
+  "nodes": [
+    4839785602,
+    5747496525,
+    5747496526,
+    4839785604,
+    5291083040,
+    4457101137,
+    4457101487,
+    4839785606,
+    4914719019,
+    4914719018,
+    4839785721,
+    4839785608,
+    4839785609,
+    4839785610,
+    4839785602
+  ],
+  "geometry": [
+    { "lat": 32.1683522, "lon": 35.2335429 },
+    { "lat": 32.1683414, "lon": 35.2336679 },
+    { "lat": 32.1682649, "lon": 35.2338729 },
+    { "lat": 32.1682654, "lon": 35.2339728 },
+    { "lat": 32.1682431, "lon": 35.2340875 },
+    { "lat": 32.1679272, "lon": 35.2340367 },
+    { "lat": 32.1678728, "lon": 35.2340367 },
+    { "lat": 32.1677580, "lon": 35.2339810 },
+    { "lat": 32.1677079, "lon": 35.2337016 },
+    { "lat": 32.1677457, "lon": 35.2334949 },
+    { "lat": 32.1680001, "lon": 35.2329521 },
+    { "lat": 32.1682148, "lon": 35.2331045 },
+    { "lat": 32.1683591, "lon": 35.2333155 },
+    { "lat": 32.1684755, "lon": 35.2333952 },
+    { "lat": 32.1683522, "lon": 35.2335429 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "name": "תלמוד-תורה יצהר",
+    "name:he": "תלמוד-תורה יצהר"
+  }
+},
+{
+  "type": "way",
+  "id": 491894541,
+  "bounds": {
+    "minlat": 32.1682974,
+    "minlon": 35.2388335,
+    "maxlat": 32.1684861,
+    "maxlon": 35.2391645
+  },
+  "nodes": [
+    4839815326,
+    4839815327,
+    4839815348,
+    4839815340,
+    4839815341,
+    4839815326
+  ],
+  "geometry": [
+    { "lat": 32.1684562, "lon": 35.2388335 },
+    { "lat": 32.1682974, "lon": 35.2389114 },
+    { "lat": 32.1683167, "lon": 35.2390664 },
+    { "lat": 32.1683289, "lon": 35.2391645 },
+    { "lat": 32.1684861, "lon": 35.2390583 },
+    { "lat": 32.1684562, "lon": 35.2388335 }
+  ],
+  "tags": {
+    "addr:city": "יצהר",
+    "amenity": "school",
+    "name": "ישיבת עוד יוסף חי",
+    "name:he": "ישיבת עוד יוסף חי"
+  }
+},
+{
+  "type": "way",
+  "id": 491894542,
+  "bounds": {
+    "minlat": 32.1681731,
+    "minlon": 35.2386247,
+    "maxlat": 32.1684562,
+    "maxlon": 35.2391167
+  },
+  "nodes": [
+    4839815325,
+    4839815331,
+    4839815330,
+    4839815342,
+    4839815329,
+    4839815328,
+    4839815343,
+    4839815344,
+    4839815345,
+    4839815346,
+    4839815347,
+    4839815348,
+    4839815327,
+    4839815326,
+    4839815325
+  ],
+  "geometry": [
+    { "lat": 32.1684382, "lon": 35.2386265 },
+    { "lat": 32.1684113, "lon": 35.2386247 },
+    { "lat": 32.1683738, "lon": 35.2386371 },
+    { "lat": 32.1683497, "lon": 35.2386546 },
+    { "lat": 32.1683079, "lon": 35.2386849 },
+    { "lat": 32.1682585, "lon": 35.2387327 },
+    { "lat": 32.1682845, "lon": 35.2388524 },
+    { "lat": 32.1682210, "lon": 35.2388902 },
+    { "lat": 32.1681731, "lon": 35.2390087 },
+    { "lat": 32.1681881, "lon": 35.2391167 },
+    { "lat": 32.1682719, "lon": 35.2390954 },
+    { "lat": 32.1683167, "lon": 35.2390664 },
+    { "lat": 32.1682974, "lon": 35.2389114 },
+    { "lat": 32.1684562, "lon": 35.2388335 },
+    { "lat": 32.1684382, "lon": 35.2386265 }
+  ],
+  "tags": {
+    "addr:city": "יצהר",
+    "amenity": "school",
+    "name": "ישיבת דורשי יחודך",
+    "name:he": "ישיבת דורשי יחודך"
+  }
+},
+{
+  "type": "way",
+  "id": 547884323,
+  "bounds": {
+    "minlat": 32.2325606,
+    "minlon": 35.3413230,
+    "maxlat": 32.2335587,
+    "maxlon": 35.3423661
+  },
+  "nodes": [
+    5293490615,
+    5293490584,
+    5293490999,
+    5293490619,
+    5293491122,
+    5293490941,
+    5293491131,
+    5293490579,
+    5293491132,
+    5293491139,
+    5293490966,
+    5293490927,
+    5293490615
+  ],
+  "geometry": [
+    { "lat": 32.2335587, "lon": 35.3418725 },
+    { "lat": 32.2333481, "lon": 35.3414863 },
+    { "lat": 32.2332864, "lon": 35.3414302 },
+    { "lat": 32.2330688, "lon": 35.3413230 },
+    { "lat": 32.2329853, "lon": 35.3413619 },
+    { "lat": 32.2328692, "lon": 35.3413230 },
+    { "lat": 32.2326661, "lon": 35.3417867 },
+    { "lat": 32.2325860, "lon": 35.3420311 },
+    { "lat": 32.2325606, "lon": 35.3422671 },
+    { "lat": 32.2331775, "lon": 35.3423661 },
+    { "lat": 32.2332646, "lon": 35.3422159 },
+    { "lat": 32.2333810, "lon": 35.3420914 },
+    { "lat": 32.2335587, "lon": 35.3418725 }
+  ],
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 548011013,
+  "bounds": {
+    "minlat": 32.2329590,
+    "minlon": 35.3304462,
+    "maxlat": 32.2337433,
+    "maxlon": 35.3317339
+  },
+  "nodes": [
+    5294605055,
+    5294605043,
+    5294605035,
+    5294605075,
+    5294599515,
+    5294605055
+  ],
+  "geometry": [
+    { "lat": 32.2337433, "lon": 35.3310942 },
+    { "lat": 32.2336344, "lon": 35.3314764 },
+    { "lat": 32.2335981, "lon": 35.3317339 },
+    { "lat": 32.2329590, "lon": 35.3316266 },
+    { "lat": 32.2330062, "lon": 35.3304462 },
+    { "lat": 32.2337433, "lon": 35.3310942 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "name": "مدرسة البنات",
+    "name:ar": "مدرسة البنات"
+  }
+},
+{
+  "type": "way",
+  "id": 554569641,
+  "bounds": {
+    "minlat": 32.2627094,
+    "minlon": 35.1842940,
+    "maxlat": 32.2637219,
+    "maxlon": 35.1853776
+  },
+  "nodes": [
+    5351793079,
+    5351793066,
+    5351791410,
+    5351791413,
+    5351793092,
+    5351793029,
+    5351793038,
+    5351793039,
+    5351793077,
+    5351793074,
+    5351793076,
+    5351791418,
+    5351793027,
+    5351793056,
+    5351793086,
+    5351793079
+  ],
+  "geometry": [
+    { "lat": 32.2637219, "lon": 35.1842940 },
+    { "lat": 32.2628965, "lon": 35.1843218 },
+    { "lat": 32.2628654, "lon": 35.1845902 },
+    { "lat": 32.2627203, "lon": 35.1850087 },
+    { "lat": 32.2627094, "lon": 35.1850859 },
+    { "lat": 32.2627203, "lon": 35.1851610 },
+    { "lat": 32.2627566, "lon": 35.1852147 },
+    { "lat": 32.2627803, "lon": 35.1852361 },
+    { "lat": 32.2632447, "lon": 35.1853776 },
+    { "lat": 32.2632864, "lon": 35.1853756 },
+    { "lat": 32.2633136, "lon": 35.1853520 },
+    { "lat": 32.2634370, "lon": 35.1850838 },
+    { "lat": 32.2634879, "lon": 35.1850301 },
+    { "lat": 32.2635877, "lon": 35.1849699 },
+    { "lat": 32.2637164, "lon": 35.1849546 },
+    { "lat": 32.2637219, "lon": 35.1842940 }
+  ],
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 554707732,
+  "bounds": {
+    "minlat": 32.2054676,
+    "minlon": 35.1631289,
+    "maxlat": 32.2061614,
+    "maxlon": 35.1640041
+  },
+  "nodes": [
+    5353119221,
+    5353119222,
+    5353119236,
+    5353119227,
+    5353119101,
+    5353119225,
+    5353119110,
+    5353119241,
+    5353119242,
+    5353119226,
+    5353119228,
+    5353119221
+  ],
+  "geometry": [
+    { "lat": 32.2061614, "lon": 35.1632276 },
+    { "lat": 32.2061614, "lon": 35.1635066 },
+    { "lat": 32.2061179, "lon": 35.1637896 },
+    { "lat": 32.2059799, "lon": 35.1640041 },
+    { "lat": 32.2055584, "lon": 35.1639443 },
+    { "lat": 32.2054858, "lon": 35.1638928 },
+    { "lat": 32.2054676, "lon": 35.1638156 },
+    { "lat": 32.2055078, "lon": 35.1636179 },
+    { "lat": 32.2057801, "lon": 35.1632491 },
+    { "lat": 32.2057836, "lon": 35.1631289 },
+    { "lat": 32.2061475, "lon": 35.1631380 },
+    { "lat": 32.2061614, "lon": 35.1632276 }
+  ],
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 659908200,
+  "bounds": {
+    "minlat": 32.1937861,
+    "minlon": 35.2616771,
+    "maxlat": 32.1949034,
+    "maxlon": 35.2632075
+  },
+  "nodes": [
+    6178431876,
+    6178431875,
+    6178431874,
+    6178431873,
+    6178431872,
+    6178431871,
+    6178431870,
+    6178431869,
+    6178431868,
+    6178431867,
+    6178431866,
+    6178431865,
+    6178431864,
+    6178431863,
+    6178431862,
+    6178431861,
+    6178431860,
+    6178431859,
+    6178431858,
+    6178431857,
+    6178431856,
+    6178431855,
+    6178431854,
+    6178431853,
+    6178431852,
+    6178431851,
+    6178431850,
+    6178431849,
+    6178431848,
+    6178431847,
+    6178431846,
+    6178431845,
+    6178431844,
+    6178431843,
+    6178431842,
+    6178431841,
+    6178431840,
+    6178431839,
+    6178431838,
+    6178431837,
+    6178431836,
+    6178431835,
+    6178431834,
+    6178431833,
+    6178431832,
+    6178431831,
+    6178431830,
+    6178431829,
+    6178431828,
+    6178431827,
+    6178431876
+  ],
+  "geometry": [
+    { "lat": 32.1946066, "lon": 35.2619589 },
+    { "lat": 32.1944972, "lon": 35.2617131 },
+    { "lat": 32.1944899, "lon": 35.2617032 },
+    { "lat": 32.1944811, "lon": 35.2616945 },
+    { "lat": 32.1944711, "lon": 35.2616873 },
+    { "lat": 32.1944598, "lon": 35.2616818 },
+    { "lat": 32.1944474, "lon": 35.2616783 },
+    { "lat": 32.1944340, "lon": 35.2616771 },
+    { "lat": 32.1944197, "lon": 35.2616785 },
+    { "lat": 32.1944046, "lon": 35.2616829 },
+    { "lat": 32.1943887, "lon": 35.2616904 },
+    { "lat": 32.1943722, "lon": 35.2617016 },
+    { "lat": 32.1941974, "lon": 35.2618793 },
+    { "lat": 32.1941877, "lon": 35.2619682 },
+    { "lat": 32.1941498, "lon": 35.2620173 },
+    { "lat": 32.1941154, "lon": 35.2620699 },
+    { "lat": 32.1940841, "lon": 35.2621255 },
+    { "lat": 32.1940554, "lon": 35.2621837 },
+    { "lat": 32.1940290, "lon": 35.2622442 },
+    { "lat": 32.1940047, "lon": 35.2623066 },
+    { "lat": 32.1939818, "lon": 35.2623706 },
+    { "lat": 32.1939602, "lon": 35.2624358 },
+    { "lat": 32.1939394, "lon": 35.2625018 },
+    { "lat": 32.1939191, "lon": 35.2625682 },
+    { "lat": 32.1938400, "lon": 35.2626178 },
+    { "lat": 32.1937951, "lon": 35.2627609 },
+    { "lat": 32.1937917, "lon": 35.2627702 },
+    { "lat": 32.1937889, "lon": 35.2627792 },
+    { "lat": 32.1937869, "lon": 35.2627883 },
+    { "lat": 32.1937861, "lon": 35.2627970 },
+    { "lat": 32.1937866, "lon": 35.2628057 },
+    { "lat": 32.1937887, "lon": 35.2628140 },
+    { "lat": 32.1937926, "lon": 35.2628221 },
+    { "lat": 32.1937985, "lon": 35.2628298 },
+    { "lat": 32.1938067, "lon": 35.2628371 },
+    { "lat": 32.1938175, "lon": 35.2628440 },
+    { "lat": 32.1939151, "lon": 35.2628397 },
+    { "lat": 32.1940124, "lon": 35.2628503 },
+    { "lat": 32.1941083, "lon": 35.2628736 },
+    { "lat": 32.1942018, "lon": 35.2629074 },
+    { "lat": 32.1942921, "lon": 35.2629495 },
+    { "lat": 32.1943781, "lon": 35.2629977 },
+    { "lat": 32.1944587, "lon": 35.2630499 },
+    { "lat": 32.1945331, "lon": 35.2631036 },
+    { "lat": 32.1946004, "lon": 35.2631569 },
+    { "lat": 32.1946593, "lon": 35.2632075 },
+    { "lat": 32.1949034, "lon": 35.2631128 },
+    { "lat": 32.1948361, "lon": 35.2628647 },
+    { "lat": 32.1947853, "lon": 35.2628832 },
+    { "lat": 32.1946027, "lon": 35.2621678 },
+    { "lat": 32.1946066, "lon": 35.2619589 }
+  ],
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 776958399,
+  "bounds": {
+    "minlat": 32.1938501,
+    "minlon": 35.2646883,
+    "maxlat": 32.1944086,
+    "maxlon": 35.2657734
+  },
+  "nodes": [
+    7249657915,
+    7249657916,
+    7249657917,
+    7249657918,
+    7249657919,
+    7249657920,
+    4435220048,
+    7249657922,
+    7249657923,
+    7249657924,
+    7249657925,
+    7249657926,
+    7249657927,
+    7249657928,
+    7249657915
+  ],
+  "geometry": [
+    { "lat": 32.1944086, "lon": 35.2656693 },
+    { "lat": 32.1941621, "lon": 35.2657080 },
+    { "lat": 32.1939206, "lon": 35.2657734 },
+    { "lat": 32.1938501, "lon": 35.2652293 },
+    { "lat": 32.1938652, "lon": 35.2646883 },
+    { "lat": 32.1940111, "lon": 35.2647002 },
+    { "lat": 32.1942667, "lon": 35.2647136 },
+    { "lat": 32.1942652, "lon": 35.2650004 },
+    { "lat": 32.1942712, "lon": 35.2650831 },
+    { "lat": 32.1943015, "lon": 35.2650891 },
+    { "lat": 32.1943001, "lon": 35.2652962 },
+    { "lat": 32.1943494, "lon": 35.2653089 },
+    { "lat": 32.1943432, "lon": 35.2654196 },
+    { "lat": 32.1943986, "lon": 35.2654255 },
+    { "lat": 32.1944086, "lon": 35.2656693 }
+  ],
+  "tags": {
+    "addr:housenumber": "14",
+    "addr:street": "קדם",
+    "amenity": "school",
+    "name": "ישיבה תיכונית הר ברכה",
+    "name:he": "ישיבה תיכונית הר ברכה"
+  }
+},
+{
+  "type": "way",
+  "id": 1037945962,
+  "bounds": {
+    "minlat": 32.1947715,
+    "minlon": 35.2617933,
+    "maxlat": 32.1957271,
+    "maxlon": 35.2636133
+  },
+  "nodes": [
+    9560174489,
+    9560174490,
+    9560174491,
+    9560174492,
+    9713347113,
+    9713347114,
+    9713347116,
+    9713416118,
+    9713416119,
+    9560174497,
+    9560174489
+  ],
+  "geometry": [
+    { "lat": 32.1955047, "lon": 35.2617933 },
+    { "lat": 32.1952209, "lon": 35.2617987 },
+    { "lat": 32.1949735, "lon": 35.2618175 },
+    { "lat": 32.1947715, "lon": 35.2618792 },
+    { "lat": 32.1951734, "lon": 35.2636133 },
+    { "lat": 32.1957271, "lon": 35.2634134 },
+    { "lat": 32.1956545, "lon": 35.2629601 },
+    { "lat": 32.1956250, "lon": 35.2625202 },
+    { "lat": 32.1956499, "lon": 35.2621957 },
+    { "lat": 32.1955251, "lon": 35.2621903 },
+    { "lat": 32.1955047, "lon": 35.2617933 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "name": "אולפנת צביה הר ברכה",
+    "name:he": "אולפנת צביה הר ברכה"
+  }
+},
+{
+  "type": "way",
+  "id": 1299718205,
+  "bounds": {
+    "minlat": 32.3008213,
+    "minlon": 35.1850638,
+    "maxlat": 32.3014485,
+    "maxlon": 35.1860460
+  },
+  "nodes": [
+    12039430498,
+    12039430499,
+    12039430500,
+    12039430501,
+    12039430502,
+    12039430503,
+    12039430498
+  ],
+  "geometry": [
+    { "lat": 32.3011107, "lon": 35.1860460 },
+    { "lat": 32.3014485, "lon": 35.1852093 },
+    { "lat": 32.3009990, "lon": 35.1850638 },
+    { "lat": 32.3008409, "lon": 35.1855096 },
+    { "lat": 32.3009361, "lon": 35.1855578 },
+    { "lat": 32.3008213, "lon": 35.1859422 },
+    { "lat": 32.3011107, "lon": 35.1860460 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "name": "Burqa Elementary Boys School",
+    "name:ar": "مدرسة برقة الابتدائية للبنين",
+    "operator": "State of Palestine"
+  }
+},
+{
+  "type": "way",
+  "id": 1299718206,
+  "bounds": {
+    "minlat": 32.3002982,
+    "minlon": 35.1853569,
+    "maxlat": 32.3009361,
+    "maxlon": 35.1860247
+  },
+  "nodes": [
+    12039430504,
+    12039430503,
+    12039430502,
+    12039430505,
+    12039430506,
+    12039430507,
+    12039430504
+  ],
+  "geometry": [
+    { "lat": 32.3007810, "lon": 35.1860247 },
+    { "lat": 32.3008213, "lon": 35.1859422 },
+    { "lat": 32.3009361, "lon": 35.1855578 },
+    { "lat": 32.3008205, "lon": 35.1854962 },
+    { "lat": 32.3004676, "lon": 35.1853569 },
+    { "lat": 32.3002982, "lon": 35.1857757 },
+    { "lat": 32.3007810, "lon": 35.1860247 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "name": "Burqa Boys Middle School",
+    "name:ar": "مدرسة برقة الثانوية للبنين",
+    "operator": "State of Palestine"
+  }
+},
+{
+  "type": "way",
+  "id": 1314373672,
+  "bounds": {
+    "minlat": 32.2929311,
+    "minlon": 35.3419848,
+    "maxlat": 32.2936436,
+    "maxlon": 35.3427577
+  },
+  "nodes": [
+    12165575074,
+    12165575075,
+    12165575076,
+    12165575077,
+    12165575078,
+    12165575079,
+    12165575080,
+    12165575081,
+    12165575082,
+    12165575083,
+    12165575074
+  ],
+  "geometry": [
+    { "lat": 32.2935657, "lon": 35.3419848 },
+    { "lat": 32.2933782, "lon": 35.3420478 },
+    { "lat": 32.2933949, "lon": 35.3422194 },
+    { "lat": 32.2929873, "lon": 35.3423012 },
+    { "lat": 32.2929311, "lon": 35.3423654 },
+    { "lat": 32.2930100, "lon": 35.3427577 },
+    { "lat": 32.2934009, "lon": 35.3425067 },
+    { "lat": 32.2935144, "lon": 35.3424109 },
+    { "lat": 32.2935469, "lon": 35.3423689 },
+    { "lat": 32.2936436, "lon": 35.3422031 },
+    { "lat": 32.2935657, "lon": 35.3419848 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "area": "yes",
+    "name": "Al-Far'a Secondary School for Girls",
+    "name:ar": "مدرسة بنات مخيم الفارعة الثانوية"
+  }
+},
+{
+  "type": "way",
+  "id": 1314373673,
+  "bounds": {
+    "minlat": 32.2962286,
+    "minlon": 35.3441649,
+    "maxlat": 32.2971219,
+    "maxlon": 35.3450260
+  },
+  "nodes": [
+    12165575084,
+    12165575085,
+    12165575086,
+    12165575087,
+    12165575088,
+    12165575089,
+    12165575090,
+    12165575091,
+    12165575092,
+    12165575084
+  ],
+  "geometry": [
+    { "lat": 32.2962585, "lon": 35.3446024 },
+    { "lat": 32.2966375, "lon": 35.3441649 },
+    { "lat": 32.2971219, "lon": 35.3447380 },
+    { "lat": 32.2968771, "lon": 35.3450260 },
+    { "lat": 32.2962286, "lon": 35.3448319 },
+    { "lat": 32.2962741, "lon": 35.3447641 },
+    { "lat": 32.2962950, "lon": 35.3447179 },
+    { "lat": 32.2962976, "lon": 35.3446532 },
+    { "lat": 32.2962898, "lon": 35.3446332 },
+    { "lat": 32.2962585, "lon": 35.3446024 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "area": "yes",
+    "name": "Al-Far'a Secondary School for Boys",
+    "name:ar": "مدرسة ذكور مخيم الفارعة الثانوية"
+  }
+},
+{
+  "type": "way",
+  "id": 1314412114,
+  "bounds": {
+    "minlat": 32.2645189,
+    "minlon": 35.3222809,
+    "maxlat": 32.2653030,
+    "maxlon": 35.3230790
+  },
+  "nodes": [
+    12165893568,
+    12165893569,
+    12165893570,
+    12165893571,
+    12165893568
+  ],
+  "geometry": [
+    { "lat": 32.2653030, "lon": 35.3223641 },
+    { "lat": 32.2647105, "lon": 35.3222809 },
+    { "lat": 32.2645189, "lon": 35.3230064 },
+    { "lat": 32.2652342, "lon": 35.3230790 },
+    { "lat": 32.2653030, "lon": 35.3223641 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "area": "yes",
+    "name": "albadan secondary school",
+    "name:ar": "albadan secondary school"
+  }
+},
+{
+  "type": "way",
+  "id": 1314636070,
+  "bounds": {
+    "minlat": 32.1644224,
+    "minlon": 35.2655015,
+    "maxlat": 32.1655307,
+    "maxlon": 35.2667716
+  },
+  "nodes": [
+    12168080386,
+    12168080387,
+    12168080388,
+    12168080389,
+    12168080390,
+    12168080391,
+    12168080386
+  ],
+  "geometry": [
+    { "lat": 32.1647284, "lon": 35.2655015 },
+    { "lat": 32.1655307, "lon": 35.2660118 },
+    { "lat": 32.1651843, "lon": 35.2667716 },
+    { "lat": 32.1649128, "lon": 35.2665989 },
+    { "lat": 32.1649532, "lon": 35.2665104 },
+    { "lat": 32.1644224, "lon": 35.2661729 },
+    { "lat": 32.1647284, "lon": 35.2655015 }
+  ],
+  "tags": {
+    "addr:street": "شارع حوارة الرئيسي",
+    "amenity": "school",
+    "area": "yes",
+    "name": "مدرسة حوار الثانوية للبنين",
+    "name:ar": "مدرسة حوار الثانوية للبنين",
+    "opening_hours": "Su-Th 07:00-13:40"
+  }
+},
+{
+  "type": "way",
+  "id": 1314638167,
+  "bounds": {
+    "minlat": 32.1754254,
+    "minlon": 35.2510598,
+    "maxlat": 32.1764469,
+    "maxlon": 35.2522595
+  },
+  "nodes": [
+    12168118461,
+    12168118462,
+    12168118463,
+    12168118464,
+    12168118465,
+    12168118466,
+    12168118461
+  ],
+  "geometry": [
+    { "lat": 32.1764469, "lon": 35.2515482 },
+    { "lat": 32.1758598, "lon": 35.2510598 },
+    { "lat": 32.1754254, "lon": 35.2518419 },
+    { "lat": 32.1759242, "lon": 35.2522595 },
+    { "lat": 32.1761608, "lon": 35.2518968 },
+    { "lat": 32.1763046, "lon": 35.2516827 },
+    { "lat": 32.1764469, "lon": 35.2515482 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "area": "yes",
+    "name": "Bourin Secondary School For Boys",
+    "name:ar": "مدرسة بورين الثانوية للبنين",
+    "name:en": "Bourin Secondary School For Boys"
+  }
+},
+{
+  "type": "way",
+  "id": 1314638183,
+  "bounds": {
+    "minlat": 32.1826844,
+    "minlon": 35.2516967,
+    "maxlat": 32.1832999,
+    "maxlon": 35.2524488
+  },
+  "nodes": [
+    12168120285,
+    12168120286,
+    12168120287,
+    12168120288,
+    12168120289,
+    12168120290,
+    12168120291,
+    12168120285
+  ],
+  "geometry": [
+    { "lat": 32.1831487, "lon": 35.2517445 },
+    { "lat": 32.1830828, "lon": 35.2516967 },
+    { "lat": 32.1828686, "lon": 35.2517905 },
+    { "lat": 32.1826874, "lon": 35.2519568 },
+    { "lat": 32.1826844, "lon": 35.2520347 },
+    { "lat": 32.1830124, "lon": 35.2524488 },
+    { "lat": 32.1832999, "lon": 35.2523037 },
+    { "lat": 32.1831487, "lon": 35.2517445 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "area": "yes",
+    "name": "Bourin School For Girls",
+    "name:ar": "مدرسة بورين للبنات"
+  }
+},
+{
+  "type": "way",
+  "id": 1314638184,
+  "bounds": {
+    "minlat": 32.2002332,
+    "minlon": 35.2415893,
+    "maxlat": 32.2008666,
+    "maxlon": 35.2427667
+  },
+  "nodes": [
+    12168120292,
+    14462266196,
+    12168120293,
+    12168120294,
+    12168120295,
+    12168120296,
+    12168120297,
+    12168120292
+  ],
+  "geometry": [
+    { "lat": 32.2008666, "lon": 35.2419006 },
+    { "lat": 32.2008081, "lon": 35.2417239 },
+    { "lat": 32.2004087, "lon": 35.2415893 },
+    { "lat": 32.2002332, "lon": 35.2424266 },
+    { "lat": 32.2003285, "lon": 35.2424615 },
+    { "lat": 32.2002445, "lon": 35.2427029 },
+    { "lat": 32.2005496, "lon": 35.2427667 },
+    { "lat": 32.2008666, "lon": 35.2419006 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "area": "yes",
+    "name": "Iraq Bourin School",
+    "name:ar": "مدرسة عراق بورين",
+    "name:he": "בית הספר עיראק בורין"
+  }
+},
+{
+  "type": "way",
+  "id": 1322965925,
+  "bounds": {
+    "minlat": 32.1908248,
+    "minlon": 35.1667427,
+    "maxlat": 32.1914966,
+    "maxlon": 35.1678039
+  },
+  "nodes": [
+    12241918942,
+    12241918943,
+    12241918944,
+    12241918945,
+    12241918946,
+    12241918947,
+    12241918948,
+    12241918949,
+    12241918950,
+    12241918951,
+    12241918942
+  ],
+  "geometry": [
+    { "lat": 32.1913093, "lon": 35.1667427 },
+    { "lat": 32.1913584, "lon": 35.1667656 },
+    { "lat": 32.1914966, "lon": 35.1673509 },
+    { "lat": 32.1911073, "lon": 35.1677805 },
+    { "lat": 32.1910461, "lon": 35.1678039 },
+    { "lat": 32.1910026, "lon": 35.1677805 },
+    { "lat": 32.1908248, "lon": 35.1675563 },
+    { "lat": 32.1910876, "lon": 35.1673369 },
+    { "lat": 32.1911548, "lon": 35.1672738 },
+    { "lat": 32.1912220, "lon": 35.1671314 },
+    { "lat": 32.1913093, "lon": 35.1667427 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "area": "yes",
+    "name": "Farata High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1549887830,
+  "bounds": {
+    "minlat": 32.2350589,
+    "minlon": 35.2057634,
+    "maxlat": 32.2366214,
+    "maxlon": 35.2066615
+  },
+  "nodes": [
+    14096707630,
+    14096707631,
+    14096707632,
+    14096707633,
+    14096707634,
+    14096707635,
+    14096707636,
+    14096707637,
+    14096707638,
+    14096707639,
+    14096707640,
+    14096707641,
+    14096707642,
+    14096707643,
+    14096707644,
+    14096707645,
+    14096707646,
+    14096707647,
+    14096707648,
+    14096707649,
+    14096707650,
+    14096707651,
+    14096707652,
+    14096707653,
+    14096707654,
+    14096707655,
+    14096707656,
+    14096707657,
+    14096707658,
+    14096707659,
+    14096707660,
+    14096707661,
+    14096707662,
+    14096707663,
+    14096707664,
+    14096707665,
+    14096707666,
+    14096707667,
+    14096707668,
+    14096707669,
+    14096707670,
+    14096707671,
+    14096707672,
+    14096707686,
+    14096707673,
+    14096707674,
+    14096707675,
+    14096707676,
+    14096707677,
+    14096707678,
+    14096707679,
+    14096707630
+  ],
+  "geometry": [
+    { "lat": 32.2365967, "lon": 35.2061478 },
+    { "lat": 32.2366214, "lon": 35.2062775 },
+    { "lat": 32.2361433, "lon": 35.2065198 },
+    { "lat": 32.2361505, "lon": 35.2065490 },
+    { "lat": 32.2360060, "lon": 35.2066228 },
+    { "lat": 32.2359932, "lon": 35.2065975 },
+    { "lat": 32.2358959, "lon": 35.2066190 },
+    { "lat": 32.2357715, "lon": 35.2066455 },
+    { "lat": 32.2357026, "lon": 35.2066555 },
+    { "lat": 32.2356227, "lon": 35.2066512 },
+    { "lat": 32.2355758, "lon": 35.2066301 },
+    { "lat": 32.2355197, "lon": 35.2066334 },
+    { "lat": 32.2354472, "lon": 35.2066543 },
+    { "lat": 32.2354219, "lon": 35.2066615 },
+    { "lat": 32.2353610, "lon": 35.2066482 },
+    { "lat": 32.2352872, "lon": 35.2066288 },
+    { "lat": 32.2352663, "lon": 35.2066173 },
+    { "lat": 32.2352037, "lon": 35.2066231 },
+    { "lat": 32.2351257, "lon": 35.2066446 },
+    { "lat": 32.2350589, "lon": 35.2065993 },
+    { "lat": 32.2350731, "lon": 35.2065801 },
+    { "lat": 32.2351094, "lon": 35.2065612 },
+    { "lat": 32.2351314, "lon": 35.2065441 },
+    { "lat": 32.2351570, "lon": 35.2065266 },
+    { "lat": 32.2352335, "lon": 35.2064889 },
+    { "lat": 32.2352615, "lon": 35.2064657 },
+    { "lat": 32.2353821, "lon": 35.2064247 },
+    { "lat": 32.2353993, "lon": 35.2063821 },
+    { "lat": 32.2354293, "lon": 35.2063233 },
+    { "lat": 32.2354977, "lon": 35.2062876 },
+    { "lat": 32.2355604, "lon": 35.2062343 },
+    { "lat": 32.2355730, "lon": 35.2061921 },
+    { "lat": 32.2355915, "lon": 35.2061292 },
+    { "lat": 32.2356061, "lon": 35.2060804 },
+    { "lat": 32.2356383, "lon": 35.2059963 },
+    { "lat": 32.2356749, "lon": 35.2059354 },
+    { "lat": 32.2357515, "lon": 35.2058860 },
+    { "lat": 32.2358232, "lon": 35.2058856 },
+    { "lat": 32.2360035, "lon": 35.2058419 },
+    { "lat": 32.2362099, "lon": 35.2057910 },
+    { "lat": 32.2362790, "lon": 35.2057739 },
+    { "lat": 32.2363029, "lon": 35.2057634 },
+    { "lat": 32.2363207, "lon": 35.2058729 },
+    { "lat": 32.2363225, "lon": 35.2058856 },
+    { "lat": 32.2363324, "lon": 35.2059572 },
+    { "lat": 32.2363472, "lon": 35.2060011 },
+    { "lat": 32.2363881, "lon": 35.2060858 },
+    { "lat": 32.2363961, "lon": 35.2061026 },
+    { "lat": 32.2363515, "lon": 35.2061165 },
+    { "lat": 32.2363764, "lon": 35.2062028 },
+    { "lat": 32.2363837, "lon": 35.2062331 },
+    { "lat": 32.2365967, "lon": 35.2061478 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Pioneers Baccalaureate School"
+  }
+},
+{
+  "type": "way",
+  "id": 1570238955,
+  "bounds": {
+    "minlat": 32.2578965,
+    "minlon": 35.1350314,
+    "maxlat": 32.2586024,
+    "maxlon": 35.1361488
+  },
+  "nodes": [
+    14305073972,
+    14305073973,
+    14305073956,
+    14305073974,
+    14305073955,
+    14305073954,
+    14305073975,
+    14305073976,
+    14305073977,
+    14305073978,
+    14305073979,
+    14305073980,
+    14305073981,
+    14305073982,
+    14305073983,
+    14305073972
+  ],
+  "geometry": [
+    { "lat": 32.2579160, "lon": 35.1350429 },
+    { "lat": 32.2581667, "lon": 35.1350314 },
+    { "lat": 32.2581984, "lon": 35.1350622 },
+    { "lat": 32.2582092, "lon": 35.1351376 },
+    { "lat": 32.2584123, "lon": 35.1352258 },
+    { "lat": 32.2586024, "lon": 35.1354669 },
+    { "lat": 32.2585586, "lon": 35.1356070 },
+    { "lat": 32.2584950, "lon": 35.1357643 },
+    { "lat": 32.2583302, "lon": 35.1361488 },
+    { "lat": 32.2581902, "lon": 35.1360561 },
+    { "lat": 32.2580462, "lon": 35.1360551 },
+    { "lat": 32.2579966, "lon": 35.1360535 },
+    { "lat": 32.2578965, "lon": 35.1357837 },
+    { "lat": 32.2579430, "lon": 35.1356281 },
+    { "lat": 32.2579718, "lon": 35.1355170 },
+    { "lat": 32.2579160, "lon": 35.1350429 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1570238960,
+  "bounds": {
+    "minlat": 32.2589314,
+    "minlon": 35.1335160,
+    "maxlat": 32.2597430,
+    "maxlon": 35.1347560
+  },
+  "nodes": [
+    14305083616,
+    14305083617,
+    14305083618,
+    14305083619,
+    14305083620,
+    14305083621,
+    14305083622,
+    14305083623,
+    14305083616
+  ],
+  "geometry": [
+    { "lat": 32.2594760, "lon": 35.1335160 },
+    { "lat": 32.2597430, "lon": 35.1339980 },
+    { "lat": 32.2594113, "lon": 35.1342946 },
+    { "lat": 32.2596319, "lon": 35.1346074 },
+    { "lat": 32.2594644, "lon": 35.1347560 },
+    { "lat": 32.2589314, "lon": 35.1345730 },
+    { "lat": 32.2590267, "lon": 35.1341175 },
+    { "lat": 32.2590902, "lon": 35.1340055 },
+    { "lat": 32.2594760, "lon": 35.1335160 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1571468800,
+  "bounds": {
+    "minlat": 32.2240035,
+    "minlon": 35.2501134,
+    "maxlat": 32.2245893,
+    "maxlon": 35.2509971
+  },
+  "nodes": [
+    14316890471,
+    14316890472,
+    14316890473,
+    14316890474,
+    14316890475,
+    14316890476,
+    14316890477,
+    14316890478,
+    14316890479,
+    14316890471
+  ],
+  "geometry": [
+    { "lat": 32.2241302, "lon": 35.2501134 },
+    { "lat": 32.2242858, "lon": 35.2501965 },
+    { "lat": 32.2245674, "lon": 35.2503581 },
+    { "lat": 32.2245893, "lon": 35.2504107 },
+    { "lat": 32.2243604, "lon": 35.2509971 },
+    { "lat": 32.2241572, "lon": 35.2508793 },
+    { "lat": 32.2240782, "lon": 35.2507688 },
+    { "lat": 32.2240035, "lon": 35.2506895 },
+    { "lat": 32.2240882, "lon": 35.2501542 },
+    { "lat": 32.2241302, "lon": 35.2501134 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1576213314,
+  "bounds": {
+    "minlat": 32.1422302,
+    "minlon": 35.2828989,
+    "maxlat": 32.1429569,
+    "maxlon": 35.2838202
+  },
+  "nodes": [
+    14355429368,
+    14355429369,
+    14355429370,
+    14355429371,
+    14355429372,
+    14355429373,
+    14355429374,
+    14355429375,
+    14355429376,
+    14355429377,
+    14355429378,
+    14355429368
+  ],
+  "geometry": [
+    { "lat": 32.1426182, "lon": 35.2828989 },
+    { "lat": 32.1429449, "lon": 35.2830746 },
+    { "lat": 32.1429569, "lon": 35.2831613 },
+    { "lat": 32.1427921, "lon": 35.2837116 },
+    { "lat": 32.1426805, "lon": 35.2838202 },
+    { "lat": 32.1425790, "lon": 35.2837715 },
+    { "lat": 32.1422302, "lon": 35.2835851 },
+    { "lat": 32.1422558, "lon": 35.2833542 },
+    { "lat": 32.1423406, "lon": 35.2831936 },
+    { "lat": 32.1424526, "lon": 35.2830090 },
+    { "lat": 32.1425826, "lon": 35.2829092 },
+    { "lat": 32.1426182, "lon": 35.2828989 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1576215014,
+  "bounds": {
+    "minlat": 32.1403290,
+    "minlon": 35.2786995,
+    "maxlat": 32.1413313,
+    "maxlon": 35.2793902
+  },
+  "nodes": [
+    14355444295,
+    14355444296,
+    14355444297,
+    14355444299,
+    14355444300,
+    14355444298,
+    14355444295
+  ],
+  "geometry": [
+    { "lat": 32.1413313, "lon": 35.2790174 },
+    { "lat": 32.1412796, "lon": 35.2793902 },
+    { "lat": 32.1403290, "lon": 35.2790534 },
+    { "lat": 32.1404113, "lon": 35.2787993 },
+    { "lat": 32.1406233, "lon": 35.2788978 },
+    { "lat": 32.1407061, "lon": 35.2786995 },
+    { "lat": 32.1413313, "lon": 35.2790174 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1576215018,
+  "bounds": {
+    "minlat": 32.1396463,
+    "minlon": 35.2786952,
+    "maxlat": 32.1402391,
+    "maxlon": 35.2797372
+  },
+  "nodes": [
+    14355462718,
+    14355462719,
+    14355462720,
+    14355462721,
+    14355462722,
+    14355462723,
+    14355462724,
+    14355462718
+  ],
+  "geometry": [
+    { "lat": 32.1402391, "lon": 35.2788581 },
+    { "lat": 32.1400875, "lon": 35.2797372 },
+    { "lat": 32.1400167, "lon": 35.2797123 },
+    { "lat": 32.1398122, "lon": 35.2795090 },
+    { "lat": 32.1398247, "lon": 35.2794701 },
+    { "lat": 32.1396463, "lon": 35.2793402 },
+    { "lat": 32.1397942, "lon": 35.2786952 },
+    { "lat": 32.1402391, "lon": 35.2788581 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1576233382,
+  "bounds": {
+    "minlat": 32.1458058,
+    "minlon": 35.2542244,
+    "maxlat": 32.1464520,
+    "maxlon": 35.2552587
+  },
+  "nodes": [
+    14355586124,
+    14355586129,
+    14355586125,
+    14355586130,
+    14355586126,
+    14355586127,
+    14355586136,
+    14355586128,
+    14355586124
+  ],
+  "geometry": [
+    { "lat": 32.1463460, "lon": 35.2542668 },
+    { "lat": 32.1464520, "lon": 35.2548059 },
+    { "lat": 32.1462948, "lon": 35.2548010 },
+    { "lat": 32.1462842, "lon": 35.2552587 },
+    { "lat": 32.1458811, "lon": 35.2552335 },
+    { "lat": 32.1458058, "lon": 35.2550893 },
+    { "lat": 32.1458217, "lon": 35.2545262 },
+    { "lat": 32.1459102, "lon": 35.2542244 },
+    { "lat": 32.1463460, "lon": 35.2542668 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1576248016,
+  "bounds": {
+    "minlat": 32.1492938,
+    "minlon": 35.2451576,
+    "maxlat": 32.1497766,
+    "maxlon": 35.2462184
+  },
+  "nodes": [
+    14355690160,
+    14355690161,
+    14355690162,
+    14355690163,
+    14355690164,
+    14355690166,
+    14355690165,
+    14355690160
+  ],
+  "geometry": [
+    { "lat": 32.1497766, "lon": 35.2452635 },
+    { "lat": 32.1495652, "lon": 35.2462184 },
+    { "lat": 32.1494078, "lon": 35.2461557 },
+    { "lat": 32.1492938, "lon": 35.2458577 },
+    { "lat": 32.1493615, "lon": 35.2452496 },
+    { "lat": 32.1495614, "lon": 35.2452713 },
+    { "lat": 32.1495863, "lon": 35.2451576 },
+    { "lat": 32.1497766, "lon": 35.2452635 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1576248018,
+  "bounds": {
+    "minlat": 32.1485317,
+    "minlon": 35.2464194,
+    "maxlat": 32.1488968,
+    "maxlon": 35.2468188
+  },
+  "nodes": [
+    14355690179,
+    14355690180,
+    14355690181,
+    14355690182,
+    14355690183,
+    14355690179
+  ],
+  "geometry": [
+    { "lat": 32.1488199, "lon": 35.2464194 },
+    { "lat": 32.1488968, "lon": 35.2467155 },
+    { "lat": 32.1486664, "lon": 35.2468188 },
+    { "lat": 32.1486121, "lon": 35.2467589 },
+    { "lat": 32.1485317, "lon": 35.2465361 },
+    { "lat": 32.1488199, "lon": 35.2464194 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1576252118,
+  "bounds": {
+    "minlat": 32.1489032,
+    "minlon": 35.2558492,
+    "maxlat": 32.1499280,
+    "maxlon": 35.2567801
+  },
+  "nodes": [
+    14355631155,
+    14355631156,
+    14355631157,
+    14355631158,
+    14355631172,
+    14355631173,
+    14355631159,
+    14355631160,
+    14355631161,
+    14355631162,
+    14355631163,
+    14355631164,
+    14355631165,
+    14355631155
+  ],
+  "geometry": [
+    { "lat": 32.1495133, "lon": 35.2560683 },
+    { "lat": 32.1495011, "lon": 35.2561887 },
+    { "lat": 32.1495853, "lon": 35.2562702 },
+    { "lat": 32.1499280, "lon": 35.2567276 },
+    { "lat": 32.1498911, "lon": 35.2567801 },
+    { "lat": 32.1495329, "lon": 35.2567786 },
+    { "lat": 32.1494457, "lon": 35.2567707 },
+    { "lat": 32.1491327, "lon": 35.2566706 },
+    { "lat": 32.1489753, "lon": 35.2566277 },
+    { "lat": 32.1489053, "lon": 35.2566027 },
+    { "lat": 32.1489032, "lon": 35.2563331 },
+    { "lat": 32.1489044, "lon": 35.2558594 },
+    { "lat": 32.1490041, "lon": 35.2558492 },
+    { "lat": 32.1495133, "lon": 35.2560683 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1576259583,
+  "bounds": {
+    "minlat": 32.1438252,
+    "minlon": 35.2846634,
+    "maxlat": 32.1447525,
+    "maxlon": 35.2856559
+  },
+  "nodes": [
+    14355823749,
+    14355823750,
+    14355823751,
+    14355823752,
+    14355823753,
+    14355823754,
+    14355823755,
+    14355823756,
+    14355823757,
+    14355823758,
+    14355823759,
+    14355823749
+  ],
+  "geometry": [
+    { "lat": 32.1446714, "lon": 35.2851424 },
+    { "lat": 32.1447525, "lon": 35.2856141 },
+    { "lat": 32.1443875, "lon": 35.2856559 },
+    { "lat": 32.1442158, "lon": 35.2856459 },
+    { "lat": 32.1441010, "lon": 35.2855415 },
+    { "lat": 32.1439597, "lon": 35.2854575 },
+    { "lat": 32.1438252, "lon": 35.2853715 },
+    { "lat": 32.1439266, "lon": 35.2847526 },
+    { "lat": 32.1440265, "lon": 35.2847373 },
+    { "lat": 32.1442955, "lon": 35.2846634 },
+    { "lat": 32.1444714, "lon": 35.2851727 },
+    { "lat": 32.1446714, "lon": 35.2851424 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1576259589,
+  "bounds": {
+    "minlat": 32.1549891,
+    "minlon": 35.2762451,
+    "maxlat": 32.1553443,
+    "maxlon": 35.2767224
+  },
+  "nodes": [
+    14355856526,
+    14355856527,
+    14355856528,
+    14355856529,
+    14355856530,
+    14355856531,
+    14355856532,
+    14355856526
+  ],
+  "geometry": [
+    { "lat": 32.1553209, "lon": 35.2762451 },
+    { "lat": 32.1553443, "lon": 35.2766975 },
+    { "lat": 32.1551629, "lon": 35.2767224 },
+    { "lat": 32.1550695, "lon": 35.2766527 },
+    { "lat": 32.1549991, "lon": 35.2764255 },
+    { "lat": 32.1549891, "lon": 35.2763341 },
+    { "lat": 32.1550137, "lon": 35.2763026 },
+    { "lat": 32.1553209, "lon": 35.2762451 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1576259591,
+  "bounds": {
+    "minlat": 32.1520463,
+    "minlon": 35.2732412,
+    "maxlat": 32.1525076,
+    "maxlon": 35.2738769
+  },
+  "nodes": [
+    14355856538,
+    14355856539,
+    14355856540,
+    14355856541,
+    14355856543,
+    14355856544,
+    14355856542,
+    14355856538
+  ],
+  "geometry": [
+    { "lat": 32.1522973, "lon": 35.2732412 },
+    { "lat": 32.1525076, "lon": 35.2737883 },
+    { "lat": 32.1521367, "lon": 35.2738769 },
+    { "lat": 32.1520463, "lon": 35.2734896 },
+    { "lat": 32.1520609, "lon": 35.2733640 },
+    { "lat": 32.1520769, "lon": 35.2733188 },
+    { "lat": 32.1520983, "lon": 35.2732866 },
+    { "lat": 32.1522973, "lon": 35.2732412 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1576259953,
+  "bounds": {
+    "minlat": 32.1647995,
+    "minlon": 35.2871584,
+    "maxlat": 32.1653895,
+    "maxlon": 35.2880919
+  },
+  "nodes": [
+    14355860006,
+    14355860007,
+    14355860008,
+    14355860009,
+    14355860010,
+    14355860011,
+    14355860012,
+    14355860013,
+    14355860014,
+    14355860006
+  ],
+  "geometry": [
+    { "lat": 32.1651853, "lon": 35.2871584 },
+    { "lat": 32.1653895, "lon": 35.2880272 },
+    { "lat": 32.1653643, "lon": 35.2880783 },
+    { "lat": 32.1653014, "lon": 35.2880919 },
+    { "lat": 32.1652406, "lon": 35.2880886 },
+    { "lat": 32.1650961, "lon": 35.2880835 },
+    { "lat": 32.1649960, "lon": 35.2880343 },
+    { "lat": 32.1649774, "lon": 35.2880020 },
+    { "lat": 32.1647995, "lon": 35.2872133 },
+    { "lat": 32.1651853, "lon": 35.2871584 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1582534155,
+  "bounds": {
+    "minlat": 32.2208662,
+    "minlon": 35.2568794,
+    "maxlat": 32.2214101,
+    "maxlon": 35.2578512
+  },
+  "nodes": [
+    14401013955,
+    14401013956,
+    14401013957,
+    14401013958,
+    14401013959,
+    14401013960,
+    14401013961,
+    14401013962,
+    14401013963,
+    14401013964,
+    14467073686,
+    14401013955
+  ],
+  "geometry": [
+    { "lat": 32.2210534, "lon": 35.2568794 },
+    { "lat": 32.2214101, "lon": 35.2571974 },
+    { "lat": 32.2213129, "lon": 35.2574281 },
+    { "lat": 32.2212457, "lon": 35.2574996 },
+    { "lat": 32.2211036, "lon": 35.2578512 },
+    { "lat": 32.2208662, "lon": 35.2576906 },
+    { "lat": 32.2209202, "lon": 35.2575850 },
+    { "lat": 32.2209026, "lon": 35.2574805 },
+    { "lat": 32.2209544, "lon": 35.2573569 },
+    { "lat": 32.2209289, "lon": 35.2573322 },
+    { "lat": 32.2209397, "lon": 35.2571779 },
+    { "lat": 32.2210534, "lon": 35.2568794 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1582534160,
+  "bounds": {
+    "minlat": 32.2256712,
+    "minlon": 35.2507920,
+    "maxlat": 32.2267666,
+    "maxlon": 35.2519332
+  },
+  "nodes": [
+    14401013992,
+    14401013997,
+    14401013993,
+    14401013994,
+    2712541784,
+    2712541782,
+    2712541781,
+    14401013995,
+    14401013996,
+    14401013992
+  ],
+  "geometry": [
+    { "lat": 32.2259810, "lon": 35.2508588 },
+    { "lat": 32.2260251, "lon": 35.2508167 },
+    { "lat": 32.2261175, "lon": 35.2507920 },
+    { "lat": 32.2263686, "lon": 35.2508608 },
+    { "lat": 32.2267666, "lon": 35.2510744 },
+    { "lat": 32.2261816, "lon": 35.2519332 },
+    { "lat": 32.2257069, "lon": 35.2514688 },
+    { "lat": 32.2256712, "lon": 35.2514049 },
+    { "lat": 32.2258099, "lon": 35.2511009 },
+    { "lat": 32.2259810, "lon": 35.2508588 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1582535659,
+  "bounds": {
+    "minlat": 32.2242219,
+    "minlon": 35.2328825,
+    "maxlat": 32.2253268,
+    "maxlon": 35.2344013
+  },
+  "nodes": [
+    14401029415,
+    14401029423,
+    14401029416,
+    14401029424,
+    14401029417,
+    14401029418,
+    14401029419,
+    14401029420,
+    14401029421,
+    14401029422,
+    14401029415
+  ],
+  "geometry": [
+    { "lat": 32.2251572, "lon": 35.2331659 },
+    { "lat": 32.2251409, "lon": 35.2334397 },
+    { "lat": 32.2253268, "lon": 35.2335315 },
+    { "lat": 32.2249287, "lon": 35.2343042 },
+    { "lat": 32.2248170, "lon": 35.2344013 },
+    { "lat": 32.2243976, "lon": 35.2340919 },
+    { "lat": 32.2242219, "lon": 35.2339613 },
+    { "lat": 32.2245231, "lon": 35.2335272 },
+    { "lat": 32.2243760, "lon": 35.2333402 },
+    { "lat": 32.2246907, "lon": 35.2328825 },
+    { "lat": 32.2251572, "lon": 35.2331659 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1582770133,
+  "bounds": {
+    "minlat": 32.2134420,
+    "minlon": 35.1880830,
+    "maxlat": 32.2139007,
+    "maxlon": 35.1886172
+  },
+  "nodes": [
+    14402558278,
+    14402558279,
+    14402558280,
+    14465144993,
+    14402558281,
+    14402558282,
+    14402558283,
+    14402558278
+  ],
+  "geometry": [
+    { "lat": 32.2138389, "lon": 35.1882235 },
+    { "lat": 32.2139007, "lon": 35.1885996 },
+    { "lat": 32.2134740, "lon": 35.1886172 },
+    { "lat": 32.2134519, "lon": 35.1885732 },
+    { "lat": 32.2134420, "lon": 35.1881478 },
+    { "lat": 32.2136894, "lon": 35.1880830 },
+    { "lat": 32.2137171, "lon": 35.1882547 },
+    { "lat": 32.2138389, "lon": 35.1882235 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1582770135,
+  "bounds": {
+    "minlat": 32.2142333,
+    "minlon": 35.1886895,
+    "maxlat": 32.2146369,
+    "maxlon": 35.1894757
+  },
+  "nodes": [
+    14402558292,
+    14402558293,
+    14402558294,
+    14402558295,
+    14402558296,
+    14402558297,
+    14402558298,
+    14402558299,
+    14402558292
+  ],
+  "geometry": [
+    { "lat": 32.2145620, "lon": 35.1886895 },
+    { "lat": 32.2146369, "lon": 35.1891779 },
+    { "lat": 32.2145975, "lon": 35.1892913 },
+    { "lat": 32.2145328, "lon": 35.1893475 },
+    { "lat": 32.2144958, "lon": 35.1894428 },
+    { "lat": 32.2144622, "lon": 35.1894751 },
+    { "lat": 32.2143278, "lon": 35.1894757 },
+    { "lat": 32.2142333, "lon": 35.1887848 },
+    { "lat": 32.2145620, "lon": 35.1886895 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1583042820,
+  "bounds": {
+    "minlat": 32.2853213,
+    "minlon": 35.1505259,
+    "maxlat": 32.2860053,
+    "maxlon": 35.1513611
+  },
+  "nodes": [
+    14404887418,
+    14404887419,
+    14404887420,
+    14404887421,
+    14404887422,
+    14404887423,
+    14404887424,
+    14404887425,
+    14404887426,
+    14404887418
+  ],
+  "geometry": [
+    { "lat": 32.2860053, "lon": 35.1508022 },
+    { "lat": 32.2858885, "lon": 35.1513611 },
+    { "lat": 32.2855399, "lon": 35.1513559 },
+    { "lat": 32.2855115, "lon": 35.1513360 },
+    { "lat": 32.2855682, "lon": 35.1511131 },
+    { "lat": 32.2855036, "lon": 35.1510806 },
+    { "lat": 32.2853213, "lon": 35.1509299 },
+    { "lat": 32.2854399, "lon": 35.1505364 },
+    { "lat": 32.2854611, "lon": 35.1505259 },
+    { "lat": 32.2860053, "lon": 35.1508022 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1583042826,
+  "bounds": {
+    "minlat": 32.2852832,
+    "minlon": 35.1480204,
+    "maxlat": 32.2856343,
+    "maxlon": 35.1484555
+  },
+  "nodes": [
+    14404887474,
+    14404887475,
+    14404887476,
+    14404887477,
+    14404887478,
+    14404887479,
+    14404887474
+  ],
+  "geometry": [
+    { "lat": 32.2856343, "lon": 35.1481137 },
+    { "lat": 32.2855623, "lon": 35.1484555 },
+    { "lat": 32.2852930, "lon": 35.1484205 },
+    { "lat": 32.2852832, "lon": 35.1482608 },
+    { "lat": 32.2853211, "lon": 35.1481307 },
+    { "lat": 32.2853575, "lon": 35.1480204 },
+    { "lat": 32.2856343, "lon": 35.1481137 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1583042844,
+  "bounds": {
+    "minlat": 32.3051195,
+    "minlon": 35.1554093,
+    "maxlat": 32.3056547,
+    "maxlon": 35.1564549
+  },
+  "nodes": [
+    14404887660,
+    14404887661,
+    14404887662,
+    14404887663,
+    14404887664,
+    14404887665,
+    14404887660
+  ],
+  "geometry": [
+    { "lat": 32.3052106, "lon": 35.1554093 },
+    { "lat": 32.3055449, "lon": 35.1554675 },
+    { "lat": 32.3056432, "lon": 35.1559044 },
+    { "lat": 32.3056547, "lon": 35.1560876 },
+    { "lat": 32.3055840, "lon": 35.1564549 },
+    { "lat": 32.3051195, "lon": 35.1563388 },
+    { "lat": 32.3052106, "lon": 35.1554093 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1583054469,
+  "bounds": {
+    "minlat": 32.3067410,
+    "minlon": 35.1635660,
+    "maxlat": 32.3072245,
+    "maxlon": 35.1642827
+  },
+  "nodes": [
+    14404981319,
+    14404981320,
+    14404981321,
+    14404981322,
+    14404981323,
+    14404975293,
+    14404981324,
+    14404981325,
+    14404981326,
+    14404981319
+  ],
+  "geometry": [
+    { "lat": 32.3072245, "lon": 35.1639300 },
+    { "lat": 32.3071414, "lon": 35.1642827 },
+    { "lat": 32.3069140, "lon": 35.1640828 },
+    { "lat": 32.3068291, "lon": 35.1639750 },
+    { "lat": 32.3067601, "lon": 35.1639499 },
+    { "lat": 32.3067410, "lon": 35.1636660 },
+    { "lat": 32.3067411, "lon": 35.1636197 },
+    { "lat": 32.3070886, "lon": 35.1635660 },
+    { "lat": 32.3071325, "lon": 35.1638609 },
+    { "lat": 32.3072245, "lon": 35.1639300 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1583054481,
+  "bounds": {
+    "minlat": 32.3014397,
+    "minlon": 35.1880276,
+    "maxlat": 32.3017658,
+    "maxlon": 35.1888333
+  },
+  "nodes": [
+    14404981362,
+    14404981363,
+    14404981364,
+    14404981365,
+    14404981366,
+    14404981367,
+    14404981368,
+    14404981369,
+    14404981370,
+    14404981371,
+    14404981362
+  ],
+  "geometry": [
+    { "lat": 32.3014632, "lon": 35.1880420 },
+    { "lat": 32.3016468, "lon": 35.1880276 },
+    { "lat": 32.3017332, "lon": 35.1880563 },
+    { "lat": 32.3017658, "lon": 35.1883479 },
+    { "lat": 32.3016574, "lon": 35.1883704 },
+    { "lat": 32.3017067, "lon": 35.1887993 },
+    { "lat": 32.3015262, "lon": 35.1888333 },
+    { "lat": 32.3015042, "lon": 35.1888001 },
+    { "lat": 32.3014519, "lon": 35.1884789 },
+    { "lat": 32.3014397, "lon": 35.1881488 },
+    { "lat": 32.3014632, "lon": 35.1880420 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1588481794,
+  "bounds": {
+    "minlat": 32.3087194,
+    "minlon": 35.1590725,
+    "maxlat": 32.3092474,
+    "maxlon": 35.1602375
+  },
+  "nodes": [
+    14444529361,
+    14444529362,
+    14444529363,
+    14444529364,
+    14444529365,
+    14444529366,
+    14444529367,
+    14444529368,
+    14444529369,
+    14444529370,
+    14444529371,
+    14444529361
+  ],
+  "geometry": [
+    { "lat": 32.3089354, "lon": 35.1590725 },
+    { "lat": 32.3090058, "lon": 35.1591718 },
+    { "lat": 32.3090618, "lon": 35.1593536 },
+    { "lat": 32.3090842, "lon": 35.1595674 },
+    { "lat": 32.3091618, "lon": 35.1597870 },
+    { "lat": 32.3092474, "lon": 35.1600473 },
+    { "lat": 32.3091930, "lon": 35.1601400 },
+    { "lat": 32.3091130, "lon": 35.1602375 },
+    { "lat": 32.3087194, "lon": 35.1599602 },
+    { "lat": 32.3088690, "lon": 35.1595012 },
+    { "lat": 32.3089010, "lon": 35.1591406 },
+    { "lat": 32.3089354, "lon": 35.1590725 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1590522301,
+  "bounds": {
+    "minlat": 32.2361137,
+    "minlon": 35.2417645,
+    "maxlat": 32.2366258,
+    "maxlon": 35.2428202
+  },
+  "nodes": [
+    14458773994,
+    14458773995,
+    14458773996,
+    14458773997,
+    14458773998,
+    14458773999,
+    14458774000,
+    14458801301,
+    14458801302,
+    14458801303,
+    14458801304,
+    14458801305,
+    14458801306,
+    14458801307,
+    14458801308,
+    14458801309,
+    14458801310,
+    14458801311,
+    14458801312,
+    14458801313,
+    14458801314,
+    14458773994
+  ],
+  "geometry": [
+    { "lat": 32.2361550, "lon": 35.2418111 },
+    { "lat": 32.2361639, "lon": 35.2417830 },
+    { "lat": 32.2361894, "lon": 35.2417645 },
+    { "lat": 32.2362349, "lon": 35.2417708 },
+    { "lat": 32.2365751, "lon": 35.2419518 },
+    { "lat": 32.2366038, "lon": 35.2419669 },
+    { "lat": 32.2366258, "lon": 35.2420072 },
+    { "lat": 32.2366223, "lon": 35.2420538 },
+    { "lat": 32.2365591, "lon": 35.2421999 },
+    { "lat": 32.2363822, "lon": 35.2425420 },
+    { "lat": 32.2363615, "lon": 35.2426016 },
+    { "lat": 32.2363511, "lon": 35.2426913 },
+    { "lat": 32.2363376, "lon": 35.2427760 },
+    { "lat": 32.2363012, "lon": 35.2428184 },
+    { "lat": 32.2362519, "lon": 35.2428202 },
+    { "lat": 32.2362109, "lon": 35.2427760 },
+    { "lat": 32.2361838, "lon": 35.2426790 },
+    { "lat": 32.2361667, "lon": 35.2425451 },
+    { "lat": 32.2361366, "lon": 35.2423995 },
+    { "lat": 32.2361137, "lon": 35.2422577 },
+    { "lat": 32.2361215, "lon": 35.2421004 },
+    { "lat": 32.2361550, "lon": 35.2418111 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1590522306,
+  "bounds": {
+    "minlat": 32.2309342,
+    "minlon": 35.2517190,
+    "maxlat": 32.2316482,
+    "maxlon": 35.2526499
+  },
+  "nodes": [
+    14458801359,
+    14458801360,
+    14458801361,
+    14458801362,
+    14458801363,
+    14458801364,
+    14458801365,
+    14458801359
+  ],
+  "geometry": [
+    { "lat": 32.2312167, "lon": 35.2517190 },
+    { "lat": 32.2314823, "lon": 35.2520226 },
+    { "lat": 32.2316482, "lon": 35.2521789 },
+    { "lat": 32.2314487, "lon": 35.2525032 },
+    { "lat": 32.2313751, "lon": 35.2526035 },
+    { "lat": 32.2312772, "lon": 35.2526499 },
+    { "lat": 32.2309342, "lon": 35.2523787 },
+    { "lat": 32.2312167, "lon": 35.2517190 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1590522317,
+  "bounds": {
+    "minlat": 32.2319027,
+    "minlon": 35.2410173,
+    "maxlat": 32.2323130,
+    "maxlon": 35.2418710
+  },
+  "nodes": [
+    14458801441,
+    14458801442,
+    14458801443,
+    14458801444,
+    14458801445,
+    14458801446,
+    14458801447,
+    14458801448,
+    14458801449,
+    14458801450,
+    14458801441
+  ],
+  "geometry": [
+    { "lat": 32.2319481, "lon": 35.2410173 },
+    { "lat": 32.2323130, "lon": 35.2411003 },
+    { "lat": 32.2322751, "lon": 35.2413550 },
+    { "lat": 32.2321892, "lon": 35.2416464 },
+    { "lat": 32.2321044, "lon": 35.2418116 },
+    { "lat": 32.2320293, "lon": 35.2418710 },
+    { "lat": 32.2319584, "lon": 35.2418555 },
+    { "lat": 32.2319192, "lon": 35.2418116 },
+    { "lat": 32.2319027, "lon": 35.2417302 },
+    { "lat": 32.2319075, "lon": 35.2415341 },
+    { "lat": 32.2319481, "lon": 35.2410173 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1590537626,
+  "bounds": {
+    "minlat": 32.2196523,
+    "minlon": 35.2497228,
+    "maxlat": 32.2201464,
+    "maxlon": 35.2504198
+  },
+  "nodes": [
+    14459011596,
+    14459011597,
+    14459011598,
+    14459045205,
+    14459011599,
+    14459045206,
+    14459011600,
+    14459045201,
+    14459045202,
+    14459045203,
+    14459045204,
+    14459011596
+  ],
+  "geometry": [
+    { "lat": 32.2197621, "lon": 35.2497228 },
+    { "lat": 32.2201171, "lon": 35.2498015 },
+    { "lat": 32.2201464, "lon": 35.2499557 },
+    { "lat": 32.2201451, "lon": 35.2500194 },
+    { "lat": 32.2201282, "lon": 35.2500672 },
+    { "lat": 32.2200783, "lon": 35.2501128 },
+    { "lat": 32.2200915, "lon": 35.2501439 },
+    { "lat": 32.2199888, "lon": 35.2502200 },
+    { "lat": 32.2198676, "lon": 35.2503286 },
+    { "lat": 32.2197964, "lon": 35.2504198 },
+    { "lat": 32.2196523, "lon": 35.2501070 },
+    { "lat": 32.2197621, "lon": 35.2497228 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1590557012,
+  "bounds": {
+    "minlat": 32.2416777,
+    "minlon": 35.1883126,
+    "maxlat": 32.2420384,
+    "maxlon": 35.1891723
+  },
+  "nodes": [
+    14459444921,
+    14459444922,
+    14459444923,
+    14459444924,
+    14459444925,
+    14459444926,
+    14459444927,
+    14459444928,
+    14459444929,
+    14459444930,
+    14459444921
+  ],
+  "geometry": [
+    { "lat": 32.2417947, "lon": 35.1883126 },
+    { "lat": 32.2419342, "lon": 35.1883959 },
+    { "lat": 32.2420384, "lon": 35.1884329 },
+    { "lat": 32.2419366, "lon": 35.1891723 },
+    { "lat": 32.2418989, "lon": 35.1891284 },
+    { "lat": 32.2417115, "lon": 35.1890763 },
+    { "lat": 32.2416777, "lon": 35.1890595 },
+    { "lat": 32.2416890, "lon": 35.1885990 },
+    { "lat": 32.2417233, "lon": 35.1885145 },
+    { "lat": 32.2417619, "lon": 35.1883733 },
+    { "lat": 32.2417947, "lon": 35.1883126 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1590566699,
+  "bounds": {
+    "minlat": 32.2018303,
+    "minlon": 35.2113645,
+    "maxlat": 32.2024246,
+    "maxlon": 35.2121593
+  },
+  "nodes": [
+    14459479997,
+    14459479998,
+    14459479999,
+    14459480000,
+    14459552301,
+    14460773584,
+    14460773585,
+    14459552302,
+    14459552303,
+    14459552304,
+    14459552305,
+    14459552306,
+    14459479997
+  ],
+  "geometry": [
+    { "lat": 32.2020797, "lon": 35.2113645 },
+    { "lat": 32.2024246, "lon": 35.2118654 },
+    { "lat": 32.2023677, "lon": 35.2120293 },
+    { "lat": 32.2023355, "lon": 35.2120799 },
+    { "lat": 32.2022514, "lon": 35.2121296 },
+    { "lat": 32.2021109, "lon": 35.2121593 },
+    { "lat": 32.2020539, "lon": 35.2121548 },
+    { "lat": 32.2020113, "lon": 35.2121345 },
+    { "lat": 32.2018778, "lon": 35.2118046 },
+    { "lat": 32.2018621, "lon": 35.2117265 },
+    { "lat": 32.2018341, "lon": 35.2116115 },
+    { "lat": 32.2018303, "lon": 35.2115813 },
+    { "lat": 32.2020797, "lon": 35.2113645 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1590567955,
+  "bounds": {
+    "minlat": 32.2245038,
+    "minlon": 35.2459390,
+    "maxlat": 32.2253312,
+    "maxlon": 35.2467686
+  },
+  "nodes": [
+    14459561224,
+    14459561225,
+    14459561226,
+    14459561227,
+    14459561228,
+    14459561224
+  ],
+  "geometry": [
+    { "lat": 32.2253312, "lon": 35.2461254 },
+    { "lat": 32.2253017, "lon": 35.2467686 },
+    { "lat": 32.2248593, "lon": 35.2466977 },
+    { "lat": 32.2245038, "lon": 35.2466243 },
+    { "lat": 32.2246035, "lon": 35.2459390 },
+    { "lat": 32.2253312, "lon": 35.2461254 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1590572799,
+  "bounds": {
+    "minlat": 32.2545251,
+    "minlon": 35.1902987,
+    "maxlat": 32.2562987,
+    "maxlon": 35.1919795
+  },
+  "nodes": [
+    14459695855,
+    14459695888,
+    14459695889,
+    14459695856,
+    14459695857,
+    14459695858,
+    14459695859,
+    14459695865,
+    14459695866,
+    14459695867,
+    14459695870,
+    14459695868,
+    14459695869,
+    14459695871,
+    14459695860,
+    14459695861,
+    14459695862,
+    14459695863,
+    14459695864,
+    14459695886,
+    14459695887,
+    14459695855
+  ],
+  "geometry": [
+    { "lat": 32.2545447, "lon": 35.1917536 },
+    { "lat": 32.2545251, "lon": 35.1916010 },
+    { "lat": 32.2546043, "lon": 35.1913886 },
+    { "lat": 32.2546797, "lon": 35.1912839 },
+    { "lat": 32.2547049, "lon": 35.1910975 },
+    { "lat": 32.2550766, "lon": 35.1909646 },
+    { "lat": 32.2553365, "lon": 35.1908127 },
+    { "lat": 32.2555386, "lon": 35.1907195 },
+    { "lat": 32.2558433, "lon": 35.1904795 },
+    { "lat": 32.2560107, "lon": 35.1903652 },
+    { "lat": 32.2561399, "lon": 35.1903017 },
+    { "lat": 32.2562424, "lon": 35.1902987 },
+    { "lat": 32.2562987, "lon": 35.1904190 },
+    { "lat": 32.2562695, "lon": 35.1905389 },
+    { "lat": 32.2556497, "lon": 35.1912699 },
+    { "lat": 32.2556289, "lon": 35.1913428 },
+    { "lat": 32.2556469, "lon": 35.1914545 },
+    { "lat": 32.2555030, "lon": 35.1916931 },
+    { "lat": 32.2553819, "lon": 35.1919795 },
+    { "lat": 32.2548403, "lon": 35.1917767 },
+    { "lat": 32.2546732, "lon": 35.1917322 },
+    { "lat": 32.2545447, "lon": 35.1917536 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1590572816,
+  "bounds": {
+    "minlat": 32.2508035,
+    "minlon": 35.2667810,
+    "maxlat": 32.2515352,
+    "maxlon": 35.2676627
+  },
+  "nodes": [
+    14459703508,
+    14459703509,
+    14459703510,
+    14459703511,
+    14459703512,
+    14459703513,
+    14459703514,
+    14459703515,
+    14459703508
+  ],
+  "geometry": [
+    { "lat": 32.2515352, "lon": 35.2667810 },
+    { "lat": 32.2514007, "lon": 35.2675600 },
+    { "lat": 32.2513413, "lon": 35.2676190 },
+    { "lat": 32.2512332, "lon": 35.2676541 },
+    { "lat": 32.2511766, "lon": 35.2676627 },
+    { "lat": 32.2510847, "lon": 35.2676004 },
+    { "lat": 32.2508310, "lon": 35.2672679 },
+    { "lat": 32.2508035, "lon": 35.2668433 },
+    { "lat": 32.2515352, "lon": 35.2667810 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1590726730,
+  "bounds": {
+    "minlat": 32.1957382,
+    "minlon": 35.2037717,
+    "maxlat": 32.1964491,
+    "maxlon": 35.2045928
+  },
+  "nodes": [
+    14460842125,
+    14460842126,
+    14460842127,
+    14460842128,
+    14460842129,
+    14460842130,
+    14460842131,
+    14460842132,
+    14460842133,
+    14460842125
+  ],
+  "geometry": [
+    { "lat": 32.1961926, "lon": 35.2037717 },
+    { "lat": 32.1964491, "lon": 35.2043187 },
+    { "lat": 32.1960526, "lon": 35.2045928 },
+    { "lat": 32.1957877, "lon": 35.2041583 },
+    { "lat": 32.1957533, "lon": 35.2040591 },
+    { "lat": 32.1957382, "lon": 35.2039934 },
+    { "lat": 32.1957684, "lon": 35.2039009 },
+    { "lat": 32.1958047, "lon": 35.2038341 },
+    { "lat": 32.1958438, "lon": 35.2038112 },
+    { "lat": 32.1961926, "lon": 35.2037717 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1590726733,
+  "bounds": {
+    "minlat": 32.1966084,
+    "minlon": 35.2051969,
+    "maxlat": 32.1973502,
+    "maxlon": 35.2061808
+  },
+  "nodes": [
+    14460842160,
+    14460842161,
+    14460842162,
+    14460842163,
+    14460842164,
+    14460842165,
+    14460842166,
+    14460842167,
+    14460842168,
+    14460842169,
+    14460842170,
+    14460842171,
+    14460842160
+  ],
+  "geometry": [
+    { "lat": 32.1973502, "lon": 35.2052567 },
+    { "lat": 32.1972058, "lon": 35.2058958 },
+    { "lat": 32.1971589, "lon": 35.2061005 },
+    { "lat": 32.1971023, "lon": 35.2061623 },
+    { "lat": 32.1970380, "lon": 35.2061808 },
+    { "lat": 32.1969453, "lon": 35.2061474 },
+    { "lat": 32.1968256, "lon": 35.2059526 },
+    { "lat": 32.1966084, "lon": 35.2054913 },
+    { "lat": 32.1966938, "lon": 35.2054287 },
+    { "lat": 32.1971132, "lon": 35.2052382 },
+    { "lat": 32.1971962, "lon": 35.2051969 },
+    { "lat": 32.1973107, "lon": 35.2052045 },
+    { "lat": 32.1973502, "lon": 35.2052567 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1590748462,
+  "bounds": {
+    "minlat": 32.2596553,
+    "minlon": 35.2663339,
+    "maxlat": 32.2605400,
+    "maxlon": 35.2668464
+  },
+  "nodes": [
+    14460999734,
+    14460999735,
+    14460999736,
+    14460999737,
+    14460999738,
+    14460999739,
+    14460999740,
+    14460999741,
+    14460999742,
+    14460999743,
+    14460999744,
+    14460999745,
+    14460999746,
+    14460999734
+  ],
+  "geometry": [
+    { "lat": 32.2600012, "lon": 35.2663339 },
+    { "lat": 32.2600632, "lon": 35.2663426 },
+    { "lat": 32.2603297, "lon": 35.2664966 },
+    { "lat": 32.2605400, "lon": 35.2666161 },
+    { "lat": 32.2605141, "lon": 35.2668406 },
+    { "lat": 32.2602682, "lon": 35.2668244 },
+    { "lat": 32.2599227, "lon": 35.2668244 },
+    { "lat": 32.2597280, "lon": 35.2668464 },
+    { "lat": 32.2596811, "lon": 35.2668435 },
+    { "lat": 32.2596567, "lon": 35.2668123 },
+    { "lat": 32.2596553, "lon": 35.2667552 },
+    { "lat": 32.2596933, "lon": 35.2666813 },
+    { "lat": 32.2598714, "lon": 35.2664337 },
+    { "lat": 32.2600012, "lon": 35.2663339 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1590758253,
+  "bounds": {
+    "minlat": 32.2721731,
+    "minlon": 35.2165273,
+    "maxlat": 32.2726100,
+    "maxlon": 35.2170464
+  },
+  "nodes": [
+    14461043896,
+    14461043897,
+    14461043898,
+    14461043899,
+    14461043900,
+    14461114101,
+    14461043896
+  ],
+  "geometry": [
+    { "lat": 32.2723813, "lon": 35.2165273 },
+    { "lat": 32.2726100, "lon": 35.2166579 },
+    { "lat": 32.2725750, "lon": 35.2167543 },
+    { "lat": 32.2725394, "lon": 35.2168849 },
+    { "lat": 32.2724261, "lon": 35.2170464 },
+    { "lat": 32.2721731, "lon": 35.2168482 },
+    { "lat": 32.2723813, "lon": 35.2165273 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1590819927,
+  "bounds": {
+    "minlat": 32.2740257,
+    "minlon": 35.1985961,
+    "maxlat": 32.2747965,
+    "maxlon": 35.1994604
+  },
+  "nodes": [
+    14461838078,
+    14461838079,
+    14461838080,
+    14461838081,
+    14461838082,
+    14461838083,
+    14461838084,
+    14461838085,
+    14461838086,
+    14461838087,
+    14461838088,
+    14461838089,
+    14461838078
+  ],
+  "geometry": [
+    { "lat": 32.2744392, "lon": 35.1985961 },
+    { "lat": 32.2747808, "lon": 35.1987346 },
+    { "lat": 32.2747965, "lon": 35.1989301 },
+    { "lat": 32.2745947, "lon": 35.1992087 },
+    { "lat": 32.2745141, "lon": 35.1992968 },
+    { "lat": 32.2744227, "lon": 35.1993437 },
+    { "lat": 32.2741852, "lon": 35.1994246 },
+    { "lat": 32.2740817, "lon": 35.1994604 },
+    { "lat": 32.2740257, "lon": 35.1993938 },
+    { "lat": 32.2740335, "lon": 35.1989525 },
+    { "lat": 32.2740403, "lon": 35.1988521 },
+    { "lat": 32.2743881, "lon": 35.1988965 },
+    { "lat": 32.2744392, "lon": 35.1985961 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1590819929,
+  "bounds": {
+    "minlat": 32.2737609,
+    "minlon": 35.2037842,
+    "maxlat": 32.2741941,
+    "maxlon": 35.2045496
+  },
+  "nodes": [
+    14461838108,
+    14461838109,
+    14461838110,
+    14461838111,
+    14461838112,
+    14461838113,
+    14461838108
+  ],
+  "geometry": [
+    { "lat": 32.2737779, "lon": 35.2037842 },
+    { "lat": 32.2741909, "lon": 35.2038380 },
+    { "lat": 32.2741941, "lon": 35.2043054 },
+    { "lat": 32.2741396, "lon": 35.2045496 },
+    { "lat": 32.2737609, "lon": 35.2044575 },
+    { "lat": 32.2737766, "lon": 35.2040448 },
+    { "lat": 32.2737779, "lon": 35.2037842 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1590832019,
+  "bounds": {
+    "minlat": 32.2738483,
+    "minlon": 35.2689825,
+    "maxlat": 32.2747452,
+    "maxlon": 35.2699857
+  },
+  "nodes": [
+    14461931520,
+    14461931539,
+    14461931538,
+    14461931521,
+    14461931522,
+    14461931523,
+    14461931524,
+    14461931525,
+    14461931526,
+    14461931527,
+    14461931520
+  ],
+  "geometry": [
+    { "lat": 32.2741630, "lon": 35.2689858 },
+    { "lat": 32.2742639, "lon": 35.2689825 },
+    { "lat": 32.2743990, "lon": 35.2690409 },
+    { "lat": 32.2747452, "lon": 35.2692099 },
+    { "lat": 32.2746426, "lon": 35.2695967 },
+    { "lat": 32.2745415, "lon": 35.2697899 },
+    { "lat": 32.2744932, "lon": 35.2699171 },
+    { "lat": 32.2742660, "lon": 35.2699601 },
+    { "lat": 32.2740062, "lon": 35.2699857 },
+    { "lat": 32.2738483, "lon": 35.2699709 },
+    { "lat": 32.2741630, "lon": 35.2689858 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1590832026,
+  "bounds": {
+    "minlat": 32.2954178,
+    "minlon": 35.2763755,
+    "maxlat": 32.2959799,
+    "maxlon": 35.2769735
+  },
+  "nodes": [
+    14461931603,
+    14461931604,
+    14461931605,
+    14461931606,
+    14461931607,
+    14461931608,
+    14461931609,
+    14461931610,
+    14461931603
+  ],
+  "geometry": [
+    { "lat": 32.2959799, "lon": 35.2763863 },
+    { "lat": 32.2959535, "lon": 35.2767287 },
+    { "lat": 32.2958209, "lon": 35.2767140 },
+    { "lat": 32.2957627, "lon": 35.2769735 },
+    { "lat": 32.2955196, "lon": 35.2769206 },
+    { "lat": 32.2954178, "lon": 35.2768677 },
+    { "lat": 32.2956280, "lon": 35.2763755 },
+    { "lat": 32.2957773, "lon": 35.2764093 },
+    { "lat": 32.2959799, "lon": 35.2763863 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1590832032,
+  "bounds": {
+    "minlat": 32.2971554,
+    "minlon": 35.2760264,
+    "maxlat": 32.2977597,
+    "maxlon": 35.2765402
+  },
+  "nodes": [
+    14461931644,
+    14461931645,
+    14461931646,
+    14461931647,
+    14461931648,
+    14461931649,
+    14461931650,
+    14461931651,
+    14461931652,
+    14461931653,
+    14461931654,
+    14461931655,
+    14461931656,
+    14461931644
+  ],
+  "geometry": [
+    { "lat": 32.2976989, "lon": 35.2760349 },
+    { "lat": 32.2977597, "lon": 35.2761145 },
+    { "lat": 32.2976849, "lon": 35.2763531 },
+    { "lat": 32.2976509, "lon": 35.2763986 },
+    { "lat": 32.2975536, "lon": 35.2764606 },
+    { "lat": 32.2974980, "lon": 35.2764653 },
+    { "lat": 32.2974792, "lon": 35.2765402 },
+    { "lat": 32.2973279, "lon": 35.2765307 },
+    { "lat": 32.2971554, "lon": 35.2765226 },
+    { "lat": 32.2972707, "lon": 35.2761121 },
+    { "lat": 32.2973063, "lon": 35.2760264 },
+    { "lat": 32.2975556, "lon": 35.2760425 },
+    { "lat": 32.2976293, "lon": 35.2760430 },
+    { "lat": 32.2976989, "lon": 35.2760349 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1590898732,
+  "bounds": {
+    "minlat": 32.2119037,
+    "minlon": 35.1720307,
+    "maxlat": 32.2125399,
+    "maxlon": 35.1728205
+  },
+  "nodes": [
+    14462584770,
+    14462584771,
+    14462584772,
+    14462584773,
+    14462584774,
+    14462584775,
+    14462584776,
+    14462584777,
+    14462584778,
+    14462584770
+  ],
+  "geometry": [
+    { "lat": 32.2121964, "lon": 35.1720307 },
+    { "lat": 32.2125399, "lon": 35.1722641 },
+    { "lat": 32.2125005, "lon": 35.1727034 },
+    { "lat": 32.2123625, "lon": 35.1728205 },
+    { "lat": 32.2120535, "lon": 35.1726871 },
+    { "lat": 32.2119037, "lon": 35.1725908 },
+    { "lat": 32.2119300, "lon": 35.1724782 },
+    { "lat": 32.2119958, "lon": 35.1723144 },
+    { "lat": 32.2120786, "lon": 35.1721574 },
+    { "lat": 32.2121964, "lon": 35.1720307 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1590904244,
+  "bounds": {
+    "minlat": 32.1879720,
+    "minlon": 35.1574313,
+    "maxlat": 32.1887907,
+    "maxlon": 35.1585144
+  },
+  "nodes": [
+    14462630526,
+    14462630527,
+    14462630528,
+    14462630529,
+    14462630552,
+    14462630553,
+    14462630530,
+    14462630531,
+    14462630532,
+    14462630533,
+    14462630534,
+    14462630535,
+    14462630536,
+    14462630537,
+    14462630538,
+    14462630526
+  ],
+  "geometry": [
+    { "lat": 32.1887907, "lon": 35.1575896 },
+    { "lat": 32.1887839, "lon": 35.1577048 },
+    { "lat": 32.1887292, "lon": 35.1578341 },
+    { "lat": 32.1886842, "lon": 35.1579399 },
+    { "lat": 32.1886366, "lon": 35.1585144 },
+    { "lat": 32.1882285, "lon": 35.1584820 },
+    { "lat": 32.1882341, "lon": 35.1579881 },
+    { "lat": 32.1880495, "lon": 35.1579984 },
+    { "lat": 32.1879720, "lon": 35.1576724 },
+    { "lat": 32.1880177, "lon": 35.1575367 },
+    { "lat": 32.1880707, "lon": 35.1574537 },
+    { "lat": 32.1881626, "lon": 35.1574313 },
+    { "lat": 32.1885260, "lon": 35.1574471 },
+    { "lat": 32.1886888, "lon": 35.1575058 },
+    { "lat": 32.1886938, "lon": 35.1575723 },
+    { "lat": 32.1887907, "lon": 35.1575896 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1591616685,
+  "bounds": {
+    "minlat": 32.1965618,
+    "minlon": 35.2193539,
+    "maxlat": 32.1971044,
+    "maxlon": 35.2201230
+  },
+  "nodes": [
+    14467027401,
+    14467027402,
+    14467027403,
+    14467027404,
+    14467027405,
+    14467027406,
+    14467027407,
+    14467027408,
+    14467027409,
+    14467027401
+  ],
+  "geometry": [
+    { "lat": 32.1967278, "lon": 35.2193539 },
+    { "lat": 32.1970950, "lon": 35.2195215 },
+    { "lat": 32.1971044, "lon": 35.2195929 },
+    { "lat": 32.1970851, "lon": 35.2200606 },
+    { "lat": 32.1969790, "lon": 35.2201230 },
+    { "lat": 32.1967075, "lon": 35.2200515 },
+    { "lat": 32.1965618, "lon": 35.2200054 },
+    { "lat": 32.1965689, "lon": 35.2197943 },
+    { "lat": 32.1966113, "lon": 35.2193818 },
+    { "lat": 32.1967278, "lon": 35.2193539 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1591616686,
+  "bounds": {
+    "minlat": 32.1967338,
+    "minlon": 35.2181512,
+    "maxlat": 32.1972863,
+    "maxlon": 35.2193793
+  },
+  "nodes": [
+    14467027410,
+    14467027429,
+    14467027411,
+    14467027428,
+    14467027412,
+    14467027413,
+    14467027414,
+    14467027415,
+    14467027416,
+    14467027410
+  ],
+  "geometry": [
+    { "lat": 32.1972863, "lon": 35.2182510 },
+    { "lat": 32.1972089, "lon": 35.2188885 },
+    { "lat": 32.1971381, "lon": 35.2193793 },
+    { "lat": 32.1970692, "lon": 35.2193765 },
+    { "lat": 32.1967831, "lon": 35.2192317 },
+    { "lat": 32.1968048, "lon": 35.2191248 },
+    { "lat": 32.1967338, "lon": 35.2190762 },
+    { "lat": 32.1970082, "lon": 35.2182280 },
+    { "lat": 32.1970897, "lon": 35.2181512 },
+    { "lat": 32.1972863, "lon": 35.2182510 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1591636303,
+  "bounds": {
+    "minlat": 32.2172962,
+    "minlon": 35.2572794,
+    "maxlat": 32.2180106,
+    "maxlon": 35.2579408
+  },
+  "nodes": [
+    14467089910,
+    14467089911,
+    14467089912,
+    14467089913,
+    14467089914,
+    14467089915,
+    14467089916,
+    14467089917,
+    14467089910
+  ],
+  "geometry": [
+    { "lat": 32.2178011, "lon": 35.2572794 },
+    { "lat": 32.2180106, "lon": 35.2573802 },
+    { "lat": 32.2179416, "lon": 35.2577363 },
+    { "lat": 32.2177666, "lon": 35.2576786 },
+    { "lat": 32.2176640, "lon": 35.2579408 },
+    { "lat": 32.2172962, "lon": 35.2576681 },
+    { "lat": 32.2173504, "lon": 35.2575655 },
+    { "lat": 32.2174727, "lon": 35.2574781 },
+    { "lat": 32.2178011, "lon": 35.2572794 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1591732261,
+  "bounds": {
+    "minlat": 32.2267015,
+    "minlon": 35.2409732,
+    "maxlat": 32.2276064,
+    "maxlon": 35.2422664
+  },
+  "nodes": [
+    14468085735,
+    14468085736,
+    14468085737,
+    14468085738,
+    14468085739,
+    14468085740,
+    14468085741,
+    14468085742,
+    14468085743,
+    14468085744,
+    14468085735
+  ],
+  "geometry": [
+    { "lat": 32.2267358, "lon": 35.2410911 },
+    { "lat": 32.2268572, "lon": 35.2409732 },
+    { "lat": 32.2271312, "lon": 35.2412331 },
+    { "lat": 32.2273814, "lon": 35.2414115 },
+    { "lat": 32.2276064, "lon": 35.2417077 },
+    { "lat": 32.2272851, "lon": 35.2420742 },
+    { "lat": 32.2271334, "lon": 35.2422664 },
+    { "lat": 32.2267306, "lon": 35.2416652 },
+    { "lat": 32.2267015, "lon": 35.2415601 },
+    { "lat": 32.2267080, "lon": 35.2414525 },
+    { "lat": 32.2267358, "lon": 35.2410911 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1591732269,
+  "bounds": {
+    "minlat": 32.2235966,
+    "minlon": 35.2389649,
+    "maxlat": 32.2245864,
+    "maxlon": 35.2400201
+  },
+  "nodes": [
+    14468085809,
+    14468085810,
+    14468085811,
+    14468085812,
+    14468085813,
+    14468085814,
+    14468085815,
+    14468085816,
+    14468085817,
+    14468085809
+  ],
+  "geometry": [
+    { "lat": 32.2238260, "lon": 35.2389649 },
+    { "lat": 32.2243269, "lon": 35.2392828 },
+    { "lat": 32.2245237, "lon": 35.2395807 },
+    { "lat": 32.2245864, "lon": 35.2397200 },
+    { "lat": 32.2245620, "lon": 35.2398430 },
+    { "lat": 32.2244842, "lon": 35.2399660 },
+    { "lat": 32.2244203, "lon": 35.2400201 },
+    { "lat": 32.2240749, "lon": 35.2399008 },
+    { "lat": 32.2235966, "lon": 35.2396807 },
+    { "lat": 32.2238260, "lon": 35.2389649 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1591793162,
+  "bounds": {
+    "minlat": 32.2347843,
+    "minlon": 35.2424218,
+    "maxlat": 32.2355048,
+    "maxlon": 35.2436646
+  },
+  "nodes": [
+    14468428042,
+    14468428043,
+    14468428044,
+    14468428045,
+    14468428046,
+    14468428047,
+    14468428048,
+    14468428049,
+    14468428050,
+    14468428051,
+    14468428052,
+    14468428053,
+    14468428042
+  ],
+  "geometry": [
+    { "lat": 32.2349959, "lon": 35.2424218 },
+    { "lat": 32.2353250, "lon": 35.2425236 },
+    { "lat": 32.2353868, "lon": 35.2426887 },
+    { "lat": 32.2354729, "lon": 35.2429983 },
+    { "lat": 32.2355032, "lon": 35.2432768 },
+    { "lat": 32.2355048, "lon": 35.2434609 },
+    { "lat": 32.2354387, "lon": 35.2436646 },
+    { "lat": 32.2348853, "lon": 35.2434870 },
+    { "lat": 32.2348527, "lon": 35.2433912 },
+    { "lat": 32.2347843, "lon": 35.2431885 },
+    { "lat": 32.2348279, "lon": 35.2431025 },
+    { "lat": 32.2348850, "lon": 35.2429100 },
+    { "lat": 32.2349959, "lon": 35.2424218 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1591795493,
+  "bounds": {
+    "minlat": 32.2311257,
+    "minlon": 35.2534949,
+    "maxlat": 32.2321017,
+    "maxlon": 35.2546916
+  },
+  "nodes": [
+    14468456563,
+    14468456564,
+    14468456565,
+    14468456566,
+    14468456567,
+    14468456568,
+    14468456569,
+    14468456563
+  ],
+  "geometry": [
+    { "lat": 32.2318126, "lon": 35.2534949 },
+    { "lat": 32.2321017, "lon": 35.2537424 },
+    { "lat": 32.2317589, "lon": 35.2543189 },
+    { "lat": 32.2316487, "lon": 35.2542745 },
+    { "lat": 32.2314314, "lon": 35.2544483 },
+    { "lat": 32.2312867, "lon": 35.2546916 },
+    { "lat": 32.2311257, "lon": 35.2545702 },
+    { "lat": 32.2318126, "lon": 35.2534949 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1591795501,
+  "bounds": {
+    "minlat": 32.2330850,
+    "minlon": 35.2454432,
+    "maxlat": 32.2338642,
+    "maxlon": 35.2464292
+  },
+  "nodes": [
+    14468456622,
+    14468456623,
+    14468456624,
+    14468456625,
+    14468456622
+  ],
+  "geometry": [
+    { "lat": 32.2334056, "lon": 35.2454432 },
+    { "lat": 32.2338642, "lon": 35.2459104 },
+    { "lat": 32.2335217, "lon": 35.2464292 },
+    { "lat": 32.2330850, "lon": 35.2460017 },
+    { "lat": 32.2334056, "lon": 35.2454432 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1591796058,
+  "bounds": {
+    "minlat": 32.2199576,
+    "minlon": 35.2305530,
+    "maxlat": 32.2211329,
+    "maxlon": 35.2319511
+  },
+  "nodes": [
+    14468458046,
+    14468458047,
+    14468458054,
+    14468458048,
+    14468458049,
+    14468458050,
+    14468458060,
+    14468458059,
+    14468458051,
+    14468458052,
+    14468458053,
+    14468458046
+  ],
+  "geometry": [
+    { "lat": 32.2205144, "lon": 35.2305530 },
+    { "lat": 32.2211189, "lon": 35.2308422 },
+    { "lat": 32.2211329, "lon": 35.2309445 },
+    { "lat": 32.2211070, "lon": 35.2310461 },
+    { "lat": 32.2208227, "lon": 35.2318596 },
+    { "lat": 32.2205586, "lon": 35.2316961 },
+    { "lat": 32.2205241, "lon": 35.2317480 },
+    { "lat": 32.2204581, "lon": 35.2316930 },
+    { "lat": 32.2203505, "lon": 35.2319511 },
+    { "lat": 32.2199576, "lon": 35.2316481 },
+    { "lat": 32.2204771, "lon": 35.2305893 },
+    { "lat": 32.2205144, "lon": 35.2305530 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1591797350,
+  "bounds": {
+    "minlat": 32.2211266,
+    "minlon": 35.2281102,
+    "maxlat": 32.2219192,
+    "maxlon": 35.2291489
+  },
+  "nodes": [
+    14468440374,
+    14468440375,
+    14468440376,
+    14468440377,
+    14468440378,
+    14468440379,
+    14468440380,
+    14468440381,
+    14468440382,
+    14468440383,
+    14468440384,
+    14468440385,
+    14468440386,
+    14468440374
+  ],
+  "geometry": [
+    { "lat": 32.2217793, "lon": 35.2281102 },
+    { "lat": 32.2218378, "lon": 35.2281277 },
+    { "lat": 32.2218809, "lon": 35.2281921 },
+    { "lat": 32.2219024, "lon": 35.2282597 },
+    { "lat": 32.2219192, "lon": 35.2284379 },
+    { "lat": 32.2215505, "lon": 35.2286995 },
+    { "lat": 32.2215619, "lon": 35.2287576 },
+    { "lat": 32.2214974, "lon": 35.2289668 },
+    { "lat": 32.2213419, "lon": 35.2291489 },
+    { "lat": 32.2211266, "lon": 35.2290519 },
+    { "lat": 32.2212370, "lon": 35.2286582 },
+    { "lat": 32.2213090, "lon": 35.2285222 },
+    { "lat": 32.2213662, "lon": 35.2284450 },
+    { "lat": 32.2217793, "lon": 35.2281102 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1591797353,
+  "bounds": {
+    "minlat": 32.2205384,
+    "minlon": 35.2282267,
+    "maxlat": 32.2211559,
+    "maxlon": 35.2289694
+  },
+  "nodes": [
+    14468440395,
+    14468440396,
+    14468440397,
+    14468440398,
+    14468440399,
+    14468440400,
+    14468440395
+  ],
+  "geometry": [
+    { "lat": 32.2209371, "lon": 35.2282267 },
+    { "lat": 32.2211559, "lon": 35.2285158 },
+    { "lat": 32.2210366, "lon": 35.2289510 },
+    { "lat": 32.2206595, "lon": 35.2288893 },
+    { "lat": 32.2205815, "lon": 35.2289694 },
+    { "lat": 32.2205384, "lon": 35.2288163 },
+    { "lat": 32.2209371, "lon": 35.2282267 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1591812297,
+  "bounds": {
+    "minlat": 32.1791440,
+    "minlon": 35.3323429,
+    "maxlat": 32.1797501,
+    "maxlon": 35.3330907
+  },
+  "nodes": [
+    14468777017,
+    14468777018,
+    14468777019,
+    14468777020,
+    14468777021,
+    14468777022,
+    14468777017
+  ],
+  "geometry": [
+    { "lat": 32.1797501, "lon": 35.3326369 },
+    { "lat": 32.1797103, "lon": 35.3330907 },
+    { "lat": 32.1791440, "lon": 35.3329804 },
+    { "lat": 32.1792105, "lon": 35.3323429 },
+    { "lat": 32.1793400, "lon": 35.3323464 },
+    { "lat": 32.1793284, "lon": 35.3325395 },
+    { "lat": 32.1797501, "lon": 35.3326369 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1591813620,
+  "bounds": {
+    "minlat": 32.1854472,
+    "minlon": 35.3250480,
+    "maxlat": 32.1859200,
+    "maxlon": 35.3258489
+  },
+  "nodes": [
+    14468787438,
+    14468787439,
+    14468787440,
+    14468787441,
+    14468787438
+  ],
+  "geometry": [
+    { "lat": 32.1859125, "lon": 35.3250779 },
+    { "lat": 32.1859200, "lon": 35.3258489 },
+    { "lat": 32.1854617, "lon": 35.3258464 },
+    { "lat": 32.1854472, "lon": 35.3250480 },
+    { "lat": 32.1859125, "lon": 35.3250779 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1591813629,
+  "bounds": {
+    "minlat": 32.1833446,
+    "minlon": 35.3307474,
+    "maxlat": 32.1840585,
+    "maxlon": 35.3312838
+  },
+  "nodes": [
+    14468787486,
+    14468787487,
+    14468787488,
+    14468787489,
+    14468787490,
+    14468787491,
+    14468787492,
+    14468787493,
+    14468787486
+  ],
+  "geometry": [
+    { "lat": 32.1834151, "lon": 35.3307474 },
+    { "lat": 32.1840421, "lon": 35.3308106 },
+    { "lat": 32.1840585, "lon": 35.3312029 },
+    { "lat": 32.1838753, "lon": 35.3312838 },
+    { "lat": 32.1837255, "lon": 35.3311926 },
+    { "lat": 32.1837126, "lon": 35.3311628 },
+    { "lat": 32.1836529, "lon": 35.3311537 },
+    { "lat": 32.1833446, "lon": 35.3309809 },
+    { "lat": 32.1834151, "lon": 35.3307474 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1592213210,
+  "bounds": {
+    "minlat": 32.1772159,
+    "minlon": 35.3388384,
+    "maxlat": 32.1777807,
+    "maxlon": 35.3396112
+  },
+  "nodes": [
+    14471716003,
+    14471716004,
+    14471716005,
+    14471716006,
+    14471716007,
+    14471716008,
+    14471716009,
+    14471716003
+  ],
+  "geometry": [
+    { "lat": 32.1772574, "lon": 35.3388855 },
+    { "lat": 32.1777392, "lon": 35.3388384 },
+    { "lat": 32.1777807, "lon": 35.3389703 },
+    { "lat": 32.1776922, "lon": 35.3395943 },
+    { "lat": 32.1774154, "lon": 35.3396112 },
+    { "lat": 32.1774457, "lon": 35.3393652 },
+    { "lat": 32.1772159, "lon": 35.3392946 },
+    { "lat": 32.1772574, "lon": 35.3388855 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1592213213,
+  "bounds": {
+    "minlat": 32.1764104,
+    "minlon": 35.3388726,
+    "maxlat": 32.1770306,
+    "maxlon": 35.3395914
+  },
+  "nodes": [
+    14471716030,
+    14471716031,
+    14471716032,
+    14471716033,
+    14471716034,
+    14471716035,
+    14471716036,
+    14471716037,
+    14471716038,
+    14471716030
+  ],
+  "geometry": [
+    { "lat": 32.1765610, "lon": 35.3388891 },
+    { "lat": 32.1767219, "lon": 35.3389318 },
+    { "lat": 32.1769157, "lon": 35.3388911 },
+    { "lat": 32.1770306, "lon": 35.3388726 },
+    { "lat": 32.1770273, "lon": 35.3395914 },
+    { "lat": 32.1767983, "lon": 35.3395661 },
+    { "lat": 32.1764572, "lon": 35.3395519 },
+    { "lat": 32.1764104, "lon": 35.3395044 },
+    { "lat": 32.1764340, "lon": 35.3393893 },
+    { "lat": 32.1765610, "lon": 35.3388891 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1592230813,
+  "bounds": {
+    "minlat": 32.1783371,
+    "minlon": 35.3349295,
+    "maxlat": 32.1789633,
+    "maxlon": 35.3354935
+  },
+  "nodes": [
+    14471502540,
+    14471502541,
+    14471502542,
+    14471502543,
+    14471502544,
+    14471502545,
+    14471502546,
+    14471502547,
+    14471502540
+  ],
+  "geometry": [
+    { "lat": 32.1783666, "lon": 35.3349295 },
+    { "lat": 32.1789633, "lon": 35.3349446 },
+    { "lat": 32.1789543, "lon": 35.3354935 },
+    { "lat": 32.1785532, "lon": 35.3354830 },
+    { "lat": 32.1784373, "lon": 35.3354708 },
+    { "lat": 32.1783791, "lon": 35.3353180 },
+    { "lat": 32.1783424, "lon": 35.3351161 },
+    { "lat": 32.1783371, "lon": 35.3349956 },
+    { "lat": 32.1783666, "lon": 35.3349295 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1592280055,
+  "bounds": {
+    "minlat": 32.1937315,
+    "minlon": 35.3690867,
+    "maxlat": 32.1942465,
+    "maxlon": 35.3697785
+  },
+  "nodes": [
+    14471937672,
+    14471937673,
+    14471937674,
+    14471937675,
+    14471937676,
+    14471937677,
+    14471937678,
+    14471937679,
+    14471937680,
+    14471937681,
+    14471937672
+  ],
+  "geometry": [
+    { "lat": 32.1939696, "lon": 35.3690867 },
+    { "lat": 32.1941182, "lon": 35.3691622 },
+    { "lat": 32.1942304, "lon": 35.3695183 },
+    { "lat": 32.1942310, "lon": 35.3695881 },
+    { "lat": 32.1942465, "lon": 35.3696699 },
+    { "lat": 32.1940424, "lon": 35.3697785 },
+    { "lat": 32.1939165, "lon": 35.3695522 },
+    { "lat": 32.1938658, "lon": 35.3693745 },
+    { "lat": 32.1937315, "lon": 35.3692038 },
+    { "lat": 32.1937387, "lon": 35.3691347 },
+    { "lat": 32.1939696, "lon": 35.3690867 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1592511556,
+  "bounds": {
+    "minlat": 32.2072252,
+    "minlon": 35.3303338,
+    "maxlat": 32.2077999,
+    "maxlon": 35.3314641
+  },
+  "nodes": [
+    14473653743,
+    14473653744,
+    14473653745,
+    14473653746,
+    14473653747,
+    14473653748,
+    14473653749,
+    14473653750,
+    14473653751,
+    14473653752,
+    14473653753,
+    14473653754,
+    14473653755,
+    14473653743
+  ],
+  "geometry": [
+    { "lat": 32.2073334, "lon": 35.3303338 },
+    { "lat": 32.2074859, "lon": 35.3303653 },
+    { "lat": 32.2076618, "lon": 35.3304492 },
+    { "lat": 32.2077933, "lon": 35.3305206 },
+    { "lat": 32.2077999, "lon": 35.3305836 },
+    { "lat": 32.2076601, "lon": 35.3307167 },
+    { "lat": 32.2075675, "lon": 35.3311159 },
+    { "lat": 32.2075342, "lon": 35.3313933 },
+    { "lat": 32.2074898, "lon": 35.3314267 },
+    { "lat": 32.2074388, "lon": 35.3314254 },
+    { "lat": 32.2073090, "lon": 35.3314641 },
+    { "lat": 32.2072252, "lon": 35.3314614 },
+    { "lat": 32.2072402, "lon": 35.3309973 },
+    { "lat": 32.2073334, "lon": 35.3303338 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1592543468,
+  "bounds": {
+    "minlat": 32.2110919,
+    "minlon": 35.3161047,
+    "maxlat": 32.2114749,
+    "maxlon": 35.3167414
+  },
+  "nodes": [
+    14473908503,
+    14473908504,
+    14473908505,
+    14473908506,
+    14473908503
+  ],
+  "geometry": [
+    { "lat": 32.2114389, "lon": 35.3161167 },
+    { "lat": 32.2114749, "lon": 35.3167414 },
+    { "lat": 32.2110919, "lon": 35.3167127 },
+    { "lat": 32.2111218, "lon": 35.3161047 },
+    { "lat": 32.2114389, "lon": 35.3161167 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1592543471,
+  "bounds": {
+    "minlat": 32.2110027,
+    "minlon": 35.3171888,
+    "maxlat": 32.2115281,
+    "maxlon": 35.3179252
+  },
+  "nodes": [
+    14473908521,
+    14473908522,
+    14473908523,
+    14473908524,
+    14473908525,
+    14473908526,
+    14473908527,
+    14473908521
+  ],
+  "geometry": [
+    { "lat": 32.2115103, "lon": 35.3171888 },
+    { "lat": 32.2115281, "lon": 35.3178944 },
+    { "lat": 32.2113320, "lon": 35.3179252 },
+    { "lat": 32.2111318, "lon": 35.3179035 },
+    { "lat": 32.2110429, "lon": 35.3178482 },
+    { "lat": 32.2110027, "lon": 35.3172385 },
+    { "lat": 32.2112461, "lon": 35.3171923 },
+    { "lat": 32.2115103, "lon": 35.3171888 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1592547590,
+  "bounds": {
+    "minlat": 32.2732177,
+    "minlon": 35.2955925,
+    "maxlat": 32.2738193,
+    "maxlon": 35.2964612
+  },
+  "nodes": [
+    14473827982,
+    14473827983,
+    14473827984,
+    14473827985,
+    14473827986,
+    14473827987,
+    14473827988,
+    14473827982
+  ],
+  "geometry": [
+    { "lat": 32.2738193, "lon": 35.2959203 },
+    { "lat": 32.2737655, "lon": 35.2964612 },
+    { "lat": 32.2732343, "lon": 35.2962536 },
+    { "lat": 32.2732177, "lon": 35.2959279 },
+    { "lat": 32.2732189, "lon": 35.2955925 },
+    { "lat": 32.2736562, "lon": 35.2958273 },
+    { "lat": 32.2737914, "lon": 35.2958786 },
+    { "lat": 32.2738193, "lon": 35.2959203 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1592547593,
+  "bounds": {
+    "minlat": 32.2717388,
+    "minlon": 35.2971878,
+    "maxlat": 32.2724558,
+    "maxlon": 35.2983506
+  },
+  "nodes": [
+    14473827998,
+    14473827999,
+    14473828000,
+    14473952101,
+    14473952102,
+    14473952103,
+    14473952104,
+    14473952105,
+    14473827998
+  ],
+  "geometry": [
+    { "lat": 32.2717388, "lon": 35.2978302 },
+    { "lat": 32.2719238, "lon": 35.2973969 },
+    { "lat": 32.2720429, "lon": 35.2971878 },
+    { "lat": 32.2722566, "lon": 35.2973392 },
+    { "lat": 32.2724558, "lon": 35.2975519 },
+    { "lat": 32.2722540, "lon": 35.2978879 },
+    { "lat": 32.2724517, "lon": 35.2980679 },
+    { "lat": 32.2722923, "lon": 35.2983506 },
+    { "lat": 32.2717388, "lon": 35.2978302 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1592585203,
+  "bounds": {
+    "minlat": 32.2520063,
+    "minlon": 35.2692421,
+    "maxlat": 32.2525506,
+    "maxlon": 35.2703519
+  },
+  "nodes": [
+    14474120059,
+    14474120060,
+    14474120061,
+    14474120062,
+    14474120063,
+    14474120064,
+    14474120065,
+    14474120066,
+    14474120067,
+    14474120068,
+    14474120059
+  ],
+  "geometry": [
+    { "lat": 32.2521281, "lon": 35.2692735 },
+    { "lat": 32.2521891, "lon": 35.2692421 },
+    { "lat": 32.2523170, "lon": 35.2693253 },
+    { "lat": 32.2525074, "lon": 35.2695793 },
+    { "lat": 32.2525451, "lon": 35.2696454 },
+    { "lat": 32.2525506, "lon": 35.2698379 },
+    { "lat": 32.2525119, "lon": 35.2703519 },
+    { "lat": 32.2523923, "lon": 35.2703335 },
+    { "lat": 32.2524000, "lon": 35.2700965 },
+    { "lat": 32.2520063, "lon": 35.2700271 },
+    { "lat": 32.2521281, "lon": 35.2692735 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1592609023,
+  "bounds": {
+    "minlat": 32.1837169,
+    "minlon": 35.2324775,
+    "maxlat": 32.1841868,
+    "maxlon": 35.2331157
+  },
+  "nodes": [
+    14474132156,
+    14474132157,
+    14474132158,
+    14474132159,
+    14474132160,
+    14474132161,
+    14474132162,
+    14474132163,
+    14474132164,
+    14474132165,
+    14474132156
+  ],
+  "geometry": [
+    { "lat": 32.1839538, "lon": 35.2324775 },
+    { "lat": 32.1841868, "lon": 35.2325477 },
+    { "lat": 32.1841372, "lon": 35.2328267 },
+    { "lat": 32.1840759, "lon": 35.2330303 },
+    { "lat": 32.1839110, "lon": 35.2331157 },
+    { "lat": 32.1838183, "lon": 35.2331099 },
+    { "lat": 32.1838219, "lon": 35.2329587 },
+    { "lat": 32.1837169, "lon": 35.2329376 },
+    { "lat": 32.1837215, "lon": 35.2327519 },
+    { "lat": 32.1838703, "lon": 35.2327695 },
+    { "lat": 32.1839538, "lon": 35.2324775 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1592916788,
+  "bounds": {
+    "minlat": 32.1875217,
+    "minlon": 35.2296443,
+    "maxlat": 32.1880635,
+    "maxlon": 35.2303648
+  },
+  "nodes": [
+    14475934651,
+    14475934652,
+    14475934653,
+    14475934654,
+    14475934655,
+    14475934656,
+    14475934657,
+    14475934658,
+    14475934651
+  ],
+  "geometry": [
+    { "lat": 32.1880635, "lon": 35.2297925 },
+    { "lat": 32.1880046, "lon": 35.2303648 },
+    { "lat": 32.1877161, "lon": 35.2302559 },
+    { "lat": 32.1876549, "lon": 35.2302411 },
+    { "lat": 32.1875217, "lon": 35.2301761 },
+    { "lat": 32.1876414, "lon": 35.2296443 },
+    { "lat": 32.1877340, "lon": 35.2296722 },
+    { "lat": 32.1878097, "lon": 35.2297532 },
+    { "lat": 32.1880635, "lon": 35.2297925 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1593105537,
+  "bounds": {
+    "minlat": 32.2193527,
+    "minlon": 35.2559673,
+    "maxlat": 32.2201577,
+    "maxlon": 35.2566431
+  },
+  "nodes": [
+    14478938602,
+    14478938603,
+    14478938604,
+    14478938605,
+    14478938606,
+    14478938607,
+    14478938608,
+    14478938609,
+    14478938614,
+    14478938610,
+    14478938611,
+    14478938612,
+    14478938613,
+    14478938602
+  ],
+  "geometry": [
+    { "lat": 32.2200904, "lon": 35.2559782 },
+    { "lat": 32.2201366, "lon": 35.2559861 },
+    { "lat": 32.2201577, "lon": 35.2560219 },
+    { "lat": 32.2201476, "lon": 35.2560825 },
+    { "lat": 32.2197441, "lon": 35.2566041 },
+    { "lat": 32.2196853, "lon": 35.2566140 },
+    { "lat": 32.2195357, "lon": 35.2566270 },
+    { "lat": 32.2194568, "lon": 35.2566431 },
+    { "lat": 32.2193527, "lon": 35.2565517 },
+    { "lat": 32.2194304, "lon": 35.2561642 },
+    { "lat": 32.2194861, "lon": 35.2561004 },
+    { "lat": 32.2196676, "lon": 35.2560130 },
+    { "lat": 32.2197920, "lon": 35.2559673 },
+    { "lat": 32.2200904, "lon": 35.2559782 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1593105538,
+  "bounds": {
+    "minlat": 32.2188853,
+    "minlon": 35.2354606,
+    "maxlat": 32.2194883,
+    "maxlon": 35.2361656
+  },
+  "nodes": [
+    14478938630,
+    14478938631,
+    14478938632,
+    14478938633,
+    14478938630
+  ],
+  "geometry": [
+    { "lat": 32.2190574, "lon": 35.2354606 },
+    { "lat": 32.2194883, "lon": 35.2356325 },
+    { "lat": 32.2193016, "lon": 35.2361656 },
+    { "lat": 32.2188853, "lon": 35.2359417 },
+    { "lat": 32.2190574, "lon": 35.2354606 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+}
+
+  ]
+}
