@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nablus coffee-shop assistant</title>
+<style>
+:root{font-family:"Segoe UI",Arial,sans-serif;color:#1a3936;background:#f8f7f1;font-size:16px}*{box-sizing:border-box}body{margin:0}main{width:min(900px,94%);margin:40px auto 60px}h1{font-family:Georgia,serif;font-size:clamp(2.1rem,6vw,3.8rem);font-weight:500;line-height:1.05;margin:.3em 0}h2{font-size:1.5rem;margin:.4em 0}h3{font-size:1rem;margin:1.3em 0 .6em}p{line-height:1.5}.status,small{font-size:.85rem;color:#405d57}.box{margin:22px 0;padding:22px;border:1px solid #bbc9be;border-radius:9px;background:#fff}label{display:block;font-weight:700;margin-bottom:8px}textarea{width:100%;padding:11px;resize:vertical;font:inherit;border:1px solid #748e84;border-radius:5px}button{cursor:pointer;border:1px solid #68877b;border-radius:5px;padding:8px 12px;background:#f4f7f1;color:#20473d;font:inherit}button:focus-visible,textarea:focus-visible{outline:3px solid #c77530;outline-offset:2px}button:disabled{opacity:.6}button.primary{background:#145c4e;color:#fff;padding:10px 20px;font-weight:600}.buttons{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.buttons button{font-size:.88rem}#activity{min-height:1.4em;display:inline-block;margin-left:.5em}#error{color:#8b3018}#count{font-size:2rem;color:#145c4e;font-weight:650}canvas{width:100%;height:auto;display:block;background:#faf9f4;border:1px solid #dde4de}table{border-collapse:collapse;width:100%;font-size:.9rem}td,th{border-bottom:1px solid #d5ded7;text-align:left;padding:8px 4px}.mapbox{max-width:650px}.legend{display:flex;gap:18px;margin:8px 0}.swatch::before{content:"";display:inline-block;width:12px;height:12px;background:#176a55;margin-right:.4em}.swatch.other::before{background:#d8ded8}.tablewrap{overflow-x:auto}details{margin:12px 0}pre{white-space:pre-wrap}
+</style></head>
+<body><main>
+<h1>Nablus coffee-shop assistant</h1>
+<p>Ask the local language model to show the final planning shortlist or test a different café spacing. The grid covers Nablus locality and uses straight-line distances.</p>
+<p id="status" class="status" role="status">Checking the local model…</p>
+<form id="form" class="box">
+<label for="question">Ask a question in English</label>
+<textarea id="question" rows="2" maxlength="600" required>Show the final planning shortlist.</textarea>
+<div class="buttons" aria-label="Example questions">
+<button type="button" data-q="Show the final planning shortlist.">Planning shortlist</button>
+<button type="button" data-q="How many grid cells pass the original rules?">Original rules</button>
+<button type="button" data-q="What if we require at least 350 m from a mapped café?">350 m from cafés</button>
+<button type="button" data-q="How many cells pass if we use only named university campuses?">Named campuses only</button></div>
+<button class="primary" id="ask">Run question</button><span id="activity" role="status"></span>
+<p id="error" role="alert" hidden></p></form>
+<section id="result" class="box" hidden aria-label="GIS result" tabindex="-1">
+<h2 id="count"></h2><p id="interpretation"></p><p id="comparison"></p>
+<div class="mapbox"><h3>Grid centres meeting your rules</h3><canvas id="map" width="780" height="430" aria-label="Map of current qualifying cells in Nablus locality; north up"></canvas>
+<div class="legend"><small class="swatch">Qualifies</small><small class="swatch other">Other grid cell</small></div>
+<small>North up · Each square is 200 m across. Full squares are shown wherever their centres fall inside the locality.</small></div>
+<h3 id="tabletitle">Example qualifying cells</h3><div class="tablewrap"><table><thead><tr id="columns"></tr></thead><tbody id="samples"></tbody></table></div>
+<p><small id="caveat"></small></p>
+<details><summary>Model plan and data source</summary><pre id="details"></pre></details>
+</section></main>
+<script>
+const byId=id=>document.getElementById(id);
+async function status(){try{const r=await fetch('/api/status');const s=await r.json();byId('status').textContent=s.ready?'Local model and Nablus GIS data are ready.':(!s.database?'GIS file missing. Keep the GIS and LLM folders together.':'Local model offline. Start the model server on port 8081.');}catch{byId('status').textContent='Could not reach the local app.';}}
+document.querySelectorAll('[data-q]').forEach(b=>b.addEventListener('click',()=>{byId('question').value=b.dataset.q;byId('question').focus();}));
+function draw(cells,step){const el=byId('map'),ctx=el.getContext('2d'),xs=cells.map(c=>c[0]),ys=cells.map(c=>c[1]);
+const left=Math.min(...xs),top=Math.max(...ys),dx=Math.max(...xs)-left+step,dy=top-Math.min(...ys)+step;
+const scale=Math.min((el.width-32)/dx,(el.height-32)/dy),mx=(el.width-dx*scale)/2,my=(el.height-dy*scale)/2;
+ctx.clearRect(0,0,el.width,el.height);for(const [x,y,ok] of cells){ctx.fillStyle=ok?'#176a55':'#d8ded8';ctx.fillRect(mx+(x-left)*scale,my+(top-y)*scale,step*scale-.4,step*scale-.4);}}
+function show(data){const e=data.evidence,p=data.plan,final=p.scope==='planning_shortlist';byId('count').textContent=final?e.passing+' cell'+(e.passing===1?'':'s')+' on the final shortlist':e.passing+' of '+e.total.toLocaleString('en-US')+' cells qualify';
+byId('interpretation').textContent=final?'The model selected the published planning shortlist. Each centre meets the three original distance rules and lies in an explicitly commercial plan polygon without a conflicting plan category at that point.':'The model interpreted your question as at least '+p.cafe_spacing_m+' m from a mapped café, within '+e.road_max_m+' m of a selected road, and within '+e.campus_max_m+' m of '+(p.scope==='named_campuses'?'a named university campus.':'any mapped university feature.');
+const delta=e.passing-e.baseline;byId('comparison').textContent='Original screen: '+e.baseline+' qualifying cells. This scenario has '+(delta===0?'the same count.':Math.abs(delta)+(delta>0?' more.':' fewer.'));
+if(!final)byId('comparison').textContent+=' Of these, '+e.commercial_passing+' also meet'+(e.commercial_passing===1?'s':'')+' the commercial-plan centre condition.';
+byId('tabletitle').textContent=final?'Ranked field-visit list':'Example qualifying cells';
+byId('caveat').textContent=final?'Commercial share is the percentage of the square inside the locality that is exclusively commercial in the study plans. Higher shares rank first, then shorter university distance, then cell ID. Visit times, rent, availability and current permission require local verification.':'The examples follow grid ID order. Distances are straight-line metres. Check campus entrances, actual competitors and available premises in person.';
+const columns=[['cell_id','Grid cell'],['road_m','Road (m)'],['campus_m','University (m)'],['cafe_m','Café (m)']];
+if(final){columns.unshift(['rank','Rank']);columns.push(['commercial_pct','Commercial share (%)']);}
+const headings=byId('columns');headings.replaceChildren();for(const [,label] of columns){const th=document.createElement('th');th.textContent=label;headings.append(th);}
+draw(e.cells,e.cell_size_m);const table=byId('samples');table.replaceChildren();for(const row of e.samples){const tr=table.insertRow();for(const [key] of columns)tr.insertCell().textContent=row[key];}
+if(!e.samples.length){const cell=table.insertRow().insertCell();cell.colSpan=columns.length;cell.textContent='No cell meets the rules.';}
+byId('details').textContent='Model: '+data.model+'\nInterpreted plan: '+JSON.stringify(p)+'\nGIS source: '+e.source;
+byId('result').hidden=false;byId('result').focus();}
+byId('form').addEventListener('submit',async ev=>{ev.preventDefault();byId('ask').disabled=true;byId('result').hidden=true;byId('error').hidden=true;byId('activity').textContent='Interpreting the question and measuring cells…';
+try{const r=await fetch('/api/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:byId('question').value})});const d=await r.json();if(!r.ok)throw Error(d.error||'The question could not be completed.');show(d);}
+catch(err){byId('error').textContent=err.message;byId('error').hidden=false;}finally{byId('ask').disabled=false;byId('activity').textContent='';status();}});status();
+</script></body></html>

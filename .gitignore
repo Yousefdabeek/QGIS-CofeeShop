@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.gguf
+*.gpkg-wal
+*.gpkg-shm
+*.qgz~
