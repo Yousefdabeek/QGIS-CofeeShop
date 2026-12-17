@@ -1,5 +1,10 @@
 # Nablus Coffee-Shop Site Selection
 
+## Report and presentation
+
+- [Café site-selection report (PDF)](report/nablus-coffee-shop-report.pdf)
+- [Project presentation (PowerPoint)](Nablus%20final%20presentation.pptx)
+
 ## Arabic school-planning pilot
 
 Follow the one-time source setup in **DEMO.md**, then open **Start Planning.cmd** to run the Nablus school-planning pilot. See **DEMO.md** for setup, the Arabic 500 m and 800 m prompts, sources, methods, and limitations. The coffee-shop materials below describe the original study.
@@ -8,7 +13,7 @@ Spatial analysis for a student-oriented coffee shop in Nablus, Palestine. At the
 
 ## Open the QGIS project
 
-Open **GIS/Nablus final site selection.qgz** in QGIS. Keep both GeoPackages beside the project. The shortlist table, maps, reproducibility files, final report and slides are included.
+Open **GIS/Nablus final site selection.qgz** in QGIS. Keep both GeoPackages beside the project. The shortlist table, maps, and reproducibility files are included.
 
 ## Run the optional LLM assistant
 
