@@ -1,9 +1,8 @@
 # Nablus Coffee-Shop Site Selection
 
-## Report and presentation
+## Project report
 
 - [Café site-selection report (PDF)](report/nablus-coffee-shop-report.pdf)
-- [Project presentation (PowerPoint)](Nablus%20final%20presentation.pptx)
 
 ## Arabic school-planning pilot
 
@@ -26,4 +25,4 @@ python Assistant/app.py
 
 On macOS, use python3 if needed. Open http://127.0.0.1:8765 and ask “Show the final planning shortlist.”
 
-See **Final report.md** for source credits and limitations. OpenStreetMap-derived data are attributed to OpenStreetMap contributors under ODbL. The supplied master-plan source is credited to GeoMOLG.
+See the [project report](report/nablus-coffee-shop-report.pdf) for source credits and limitations. OpenStreetMap-derived data are attributed to OpenStreetMap contributors under ODbL. The supplied master-plan source is credited to GeoMOLG.
